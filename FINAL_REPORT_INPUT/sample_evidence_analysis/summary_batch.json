@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "CASE-F58B64",
+    "case_name": "Spear-Phishing & Wire Fraud Investigation",
+    "evidence_id": "EV-A17706BD",
+    "filename": "suspicious_email.eml",
+    "sha256": "28595e0b08f4be576988b599a4432ff37c015b70f5edf341bbbe73cc9908e1cd",
+    "md5": "5e716a770e4abd332b344a215a34d428",
+    "score": 100,
+    "severity": "Critical",
+    "indicators_count": 6,
+    "attachments_count": 1,
+    "routing_hops_count": 5,
+    "pdf_filename": "MailTrace_Report_EV-A17706BD_suspicious_email.pdf"
+  },
+  {
+    "case_id": "CASE-68AA41",
+    "case_name": "Contract Spoofing & Magic-Byte Mismatch",
+    "evidence_id": "EV-6BB39593",
+    "filename": "attachment_mismatch.eml",
+    "sha256": "3787d9b42cf65d77f9317f82b2e085f48dfb51b117a1d0b788f1bd35fd2bc53a",
+    "md5": "63a1931014f0732412b0ce514ef48024",
+    "score": 35,
+    "severity": "Moderate",
+    "indicators_count": 2,
+    "attachments_count": 1,
+    "routing_hops_count": 1,
+    "pdf_filename": "MailTrace_Report_EV-6BB39593_attachment_mismatch.pdf"
+  },
+  {
+    "case_id": "CASE-0F798C",
+    "case_name": "Helpdesk Support Impersonation Analysis",
+    "evidence_id": "EV-154750FB",
+    "filename": "replyto_mismatch.eml",
+    "sha256": "e9231c577bdc685990f14a9174dbe62a822f4a9078a7497d9c6815991a4e2593",
+    "md5": "e264f25cfb0534cc631cffcc10673c9e",
+    "score": 40,
+    "severity": "Moderate",
+    "indicators_count": 2,
+    "attachments_count": 0,
+    "routing_hops_count": 1,
+    "pdf_filename": "MailTrace_Report_EV-154750FB_replyto_mismatch.pdf"
+  },
+  {
+    "case_id": "CASE-4623A4",
+    "case_name": "Corporate Milestone Baseline Verification",
+    "evidence_id": "EV-201170A6",
+    "filename": "normal_email.eml",
+    "sha256": "e29d9a71dc79422a7222af552ac8d3087224c119f3fbb2ec4c50bd297c4132e0",
+    "md5": "e3ed29dd63065ad7b60c1b7e034aca0b",
+    "score": 0,
+    "severity": "Low",
+    "indicators_count": 0,
+    "attachments_count": 1,
+    "routing_hops_count": 2,
+    "pdf_filename": "MailTrace_Report_EV-201170A6_normal_email.pdf"
+  }
+]

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',system-ui,sans-serif;">
+  <defs>
+    <filter id="dfdShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <text x="550" y="45" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="bold">MAILTRACE — DATA FLOW DIAGRAM (DFD LEVEL 1)</text>
+  <text x="550" y="70" text-anchor="middle" fill="#94a3b8" font-size="13">Logical Flow of Evidence Artifacts Between External Entities, Forensic Processes, and Data Stores</text>
+
+  <!-- External Entity: Forensic Investigator -->
+  <rect x="40" y="270" width="140" height="110" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="110" y="315" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="bold">Forensic</text>
+  <text x="110" y="335" text-anchor="middle" fill="#e0f2fe" font-size="14" font-weight="bold">Investigator</text>
+  <text x="110" y="360" text-anchor="middle" fill="#94a3b8" font-size="11">(External Entity)</text>
+
+  <!-- Process 1.0: Case Management -->
+  <circle cx="310" cy="160" r="55" fill="#1e293b" stroke="#818cf8" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="310" y="145" text-anchor="middle" fill="#c7d2fe" font-size="12" font-weight="bold">1.0</text>
+  <text x="310" y="165" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Manage</text>
+  <text x="310" y="180" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Cases</text>
+
+  <!-- Process 2.0: Evidence Ingestion & Hashing -->
+  <circle cx="310" cy="380" r="55" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="310" y="365" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="bold">2.0</text>
+  <text x="310" y="385" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Ingest &amp;</text>
+  <text x="310" y="400" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Hash Evidence</text>
+
+  <!-- Process 3.0: Forensic Parser & Analyzers -->
+  <circle cx="610" cy="380" r="60" fill="#1e293b" stroke="#10b981" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="610" y="360" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="bold">3.0</text>
+  <text x="610" y="380" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Parse &amp; Extract</text>
+  <text x="610" y="398" text-anchor="middle" fill="#ffffff" font-size="12">Headers, Hops,</text>
+  <text x="610" y="412" text-anchor="middle" fill="#ffffff" font-size="12">Magic Bytes</text>
+
+  <!-- Process 4.0: Risk & Indicator Assessment -->
+  <circle cx="890" cy="380" r="60" fill="#1e293b" stroke="#f59e0b" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="890" y="360" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">4.0</text>
+  <text x="890" y="380" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Evaluate Rules</text>
+  <text x="890" y="398" text-anchor="middle" fill="#ffffff" font-size="12">&amp; Calculate</text>
+  <text x="890" y="412" text-anchor="middle" fill="#ffffff" font-size="12">Risk Score</text>
+
+  <!-- Process 5.0: ReportLab Generation -->
+  <circle cx="610" cy="590" r="55" fill="#1e293b" stroke="#ec4899" stroke-width="2" filter="url(#dfdShadow)"/>
+  <text x="610" y="575" text-anchor="middle" fill="#fbcfe8" font-size="12" font-weight="bold">5.0</text>
+  <text x="610" y="595" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">Generate PDF</text>
+  <text x="610" y="610" text-anchor="middle" fill="#ffffff" font-size="12">Forensic Report</text>
+
+  <!-- Data Stores -->
+  <!-- D1: Cases Store -->
+  <g transform="translate(480, 135)">
+    <line x1="0" y1="0" x2="160" y2="0" stroke="#818cf8" stroke-width="2"/>
+    <line x1="0" y1="45" x2="160" y2="45" stroke="#818cf8" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="45" stroke="#818cf8" stroke-width="2"/>
+    <rect x="0" y="0" width="160" height="45" fill="#1e293b" opacity="0.8"/>
+    <text x="15" y="27" fill="#818cf8" font-size="12" font-weight="bold">D1</text>
+    <text x="45" y="27" fill="#f8fafc" font-size="12" font-weight="bold">cases collection</text>
+  </g>
+
+  <!-- D2: Evidence Store -->
+  <g transform="translate(480, 240)">
+    <line x1="0" y1="0" x2="160" y2="0" stroke="#38bdf8" stroke-width="2"/>
+    <line x1="0" y1="45" x2="160" y2="45" stroke="#38bdf8" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="45" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="0" y="0" width="160" height="45" fill="#1e293b" opacity="0.8"/>
+    <text x="15" y="27" fill="#38bdf8" font-size="12" font-weight="bold">D2</text>
+    <text x="45" y="27" fill="#f8fafc" font-size="12" font-weight="bold">evidence collection</text>
+  </g>
+
+  <!-- D3-D5: Forensic Artifacts -->
+  <g transform="translate(720, 200)">
+    <line x1="0" y1="0" x2="190" y2="0" stroke="#10b981" stroke-width="2"/>
+    <line x1="0" y1="55" x2="190" y2="55" stroke="#10b981" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="55" stroke="#10b981" stroke-width="2"/>
+    <rect x="0" y="0" width="190" height="55" fill="#1e293b" opacity="0.8"/>
+    <text x="10" y="25" fill="#10b981" font-size="11" font-weight="bold">D3-D5</text>
+    <text x="55" y="24" fill="#f8fafc" font-size="11" font-weight="bold">emails, attachments</text>
+    <text x="55" y="42" fill="#94a3b8" font-size="10">&amp; indicators collections</text>
+  </g>
+
+  <!-- D6: Investigations Store -->
+  <g transform="translate(800, 520)">
+    <line x1="0" y1="0" x2="180" y2="0" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="0" y1="45" x2="180" y2="45" stroke="#f59e0b" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="45" stroke="#f59e0b" stroke-width="2"/>
+    <rect x="0" y="0" width="180" height="45" fill="#1e293b" opacity="0.8"/>
+    <text x="15" y="27" fill="#f59e0b" font-size="12" font-weight="bold">D6</text>
+    <text x="45" y="27" fill="#f8fafc" font-size="12" font-weight="bold">investigations</text>
+  </g>
+
+  <!-- Data Flow Lines & Arrows -->
+  <path d="M 140,270 L 140,160 L 255,160" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="165" y="152" fill="#94a3b8" font-size="10">Case metadata</text>
+
+  <path d="M 180,335 L 255,360" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="180" y="328" fill="#38bdf8" font-size="10">.EML Raw File</text>
+
+  <path d="M 365,160 L 480,160" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="390" y="152" fill="#818cf8" font-size="10">Store Case</text>
+
+  <path d="M 355,350 L 480,265" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="385" y="300" fill="#38bdf8" font-size="10">Store Hashes &amp; Meta</text>
+
+  <path d="M 365,380 L 550,380" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="415" y="372" fill="#38bdf8" font-size="10">Raw byte stream</text>
+
+  <path d="M 670,380 L 830,380" fill="none" stroke="#10b981" stroke-width="1.5"/>
+  <text x="695" y="372" fill="#10b981" font-size="10">Parsed Artifacts</text>
+
+  <path d="M 640,325 L 720,250" fill="none" stroke="#10b981" stroke-width="1.5"/>
+  <text x="645" y="275" fill="#10b981" font-size="10">Store Artifacts</text>
+
+  <path d="M 890,440 L 890,520" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="895" y="485" fill="#f59e0b" font-size="10">Store Scores</text>
+
+  <path d="M 800,550 L 665,580" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="700" y="560" fill="#f59e0b" font-size="10">Fetch Investigation</text>
+
+  <path d="M 555,590 L 110,590 L 110,380" fill="none" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="240" y="582" fill="#ec4899" font-size="10.5">Delivers Generated PDF Forensic Report</text>
+</svg>

@@ -1,0 +1,31 @@
+Received: from mail.vendor-docs.test (mail.vendor-docs.test [198.51.100.50])
+	by mx.receiver-corp.test (Postfix) with ESMTP id 1AaBbCcDdEe1
+	for <purchasing@receiver-corp.test>; Wed, 12 Aug 2026 11:20:00 +0000 (UTC)
+From: Vendor Billing <invoices@vendor-docs.test>
+To: Purchasing <purchasing@receiver-corp.test>
+Subject: Scanned Contract Agreement - August 2026
+Date: Wed, 12 Aug 2026 11:19:40 +0000
+Message-ID: <DOC-MISMATCH-98172@vendor-docs.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============55443322110099887=="
+
+--===============55443322110099887==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Team,
+
+Attached is the scanned PDF copy of the renewed service agreement for your review.
+
+Thanks,
+Vendor Billing Team
+
+--===============55443322110099887==
+Content-Type: application/pdf; name="Signed_Agreement.pdf"
+Content-Disposition: attachment; filename="Signed_Agreement.pdf"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAIAAAAAAAAAAAAAAAAAAAAAAAIABwAc2NyaXB0LnZic1VUCQADAAAAAAAAAFV4CwAB
+BOgDAAAE6AMAAFsrKCrNyy9TKM8vyklRBACfsgWlEwAAAA==
+
+--===============55443322110099887==--

@@ -1,0 +1,19 @@
+{
+  "database_name": "mailtrace",
+  "collections": [
+    "attachments",
+    "indicators",
+    "cases",
+    "evidence",
+    "emails",
+    "investigations"
+  ],
+  "counts": {
+    "attachments": 5,
+    "indicators": 22,
+    "cases": 6,
+    "evidence": 6,
+    "emails": 6,
+    "investigations": 6
+  }
+}

@@ -1,0 +1,41 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\Sanika\AppData\Local\Programs\Python\Python311\python.exe
+cachedir: .pytest_cache
+rootdir: D:\MAILTRACE
+configfile: pytest.ini
+testpaths: backend/app/tests
+plugins: anyio-4.13.0, asyncio-1.4.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 7 items
+
+backend/app/tests/test_forensics.py::test_health_check PASSED            [ 14%]
+backend/app/tests/test_forensics.py::test_hash_calculation PASSED        [ 28%]
+backend/app/tests/test_forensics.py::test_attachment_mismatch_detection PASSED [ 42%]
+backend/app/tests/test_forensics.py::test_executable_attachment_flag PASSED [ 57%]
+backend/app/tests/test_forensics.py::test_body_extraction PASSED         [ 71%]
+backend/app/tests/test_forensics.py::test_routing_hops_parsing PASSED    [ 85%]
+backend/app/tests/test_forensics.py::test_case_creation_and_evidence_upload PASSED [100%]
+
+============================== warnings summary ===============================
+backend\app\config.py:5
+  D:\MAILTRACE\backend\app\config.py:5: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class Settings(BaseSettings):
+
+backend\app\schemas\forensic_schemas.py:6
+  D:\MAILTRACE\backend\app\schemas\forensic_schemas.py:6: PydanticDeprecatedSince20: Using extra keyword arguments on `Field` is deprecated and will be removed. Use `json_schema_extra` instead. (Extra keys: 'example'). Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    case_name: str = Field(..., min_length=1, max_length=200, example="Suspicious Invoice Investigation")
+
+backend\app\schemas\forensic_schemas.py:7
+  D:\MAILTRACE\backend\app\schemas\forensic_schemas.py:7: PydanticDeprecatedSince20: Using extra keyword arguments on `Field` is deprecated and will be removed. Use `json_schema_extra` instead. (Extra keys: 'example'). Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    description: Optional[str] = Field("", max_length=2000, example="Analysis of an email containing a suspicious invoice attachment.")
+
+backend\app\schemas\forensic_schemas.py:8
+  D:\MAILTRACE\backend\app\schemas\forensic_schemas.py:8: PydanticDeprecatedSince20: Using extra keyword arguments on `Field` is deprecated and will be removed. Use `json_schema_extra` instead. (Extra keys: 'example'). Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    investigator: str = Field("Lead Investigator", max_length=100, example="Forensic Analyst Jane Doe")
+
+backend\app\schemas\forensic_schemas.py:9
+  D:\MAILTRACE\backend\app\schemas\forensic_schemas.py:9: PydanticDeprecatedSince20: Using extra keyword arguments on `Field` is deprecated and will be removed. Use `json_schema_extra` instead. (Extra keys: 'example'). Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    reference_number: Optional[str] = Field(None, max_length=50, example="CASE-2026-0891")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 7 passed, 5 warnings in 0.97s ========================

@@ -1,0 +1,97 @@
+[
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a557012b"
+    },
+    "evidence_id": "EV-19C0A27D",
+    "case_id": "CASE-C3BC20",
+    "filename": "suspicious_email.eml",
+    "file_size": 2357,
+    "sha256": "28595e0b08f4be576988b599a4432ff37c015b70f5edf341bbbe73cc9908e1cd",
+    "md5": "5e716a770e4abd332b344a215a34d428",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-19C0A27D_suspicious_email.eml",
+    "uploaded_at": "2026-09-28 16:12:50 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a87fc"
+    },
+    "evidence_id": "EV-05602DD1",
+    "case_id": "CASE-7DACF2",
+    "filename": "suspicious_email.eml",
+    "file_size": 2357,
+    "sha256": "28595e0b08f4be576988b599a4432ff37c015b70f5edf341bbbe73cc9908e1cd",
+    "md5": "5e716a770e4abd332b344a215a34d428",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-05602DD1_suspicious_email.eml",
+    "uploaded_at": "2026-09-28 16:20:20 UTC",
+    "is_duplicate": true,
+    "duplicate_of": [
+      "EV-19C0A27D"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e343"
+    },
+    "evidence_id": "EV-A17706BD",
+    "case_id": "CASE-F58B64",
+    "filename": "suspicious_email.eml",
+    "file_size": 2357,
+    "sha256": "28595e0b08f4be576988b599a4432ff37c015b70f5edf341bbbe73cc9908e1cd",
+    "md5": "5e716a770e4abd332b344a215a34d428",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-A17706BD_suspicious_email.eml",
+    "uploaded_at": "2026-09-28 16:34:16 UTC",
+    "is_duplicate": true,
+    "duplicate_of": [
+      "EV-19C0A27D",
+      "EV-05602DD1"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e34e"
+    },
+    "evidence_id": "EV-6BB39593",
+    "case_id": "CASE-68AA41",
+    "filename": "attachment_mismatch.eml",
+    "file_size": 1145,
+    "sha256": "3787d9b42cf65d77f9317f82b2e085f48dfb51b117a1d0b788f1bd35fd2bc53a",
+    "md5": "63a1931014f0732412b0ce514ef48024",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-6BB39593_attachment_mismatch.eml",
+    "uploaded_at": "2026-09-28 16:34:17 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  {
+    "_id": {
+      "$oid": "6aba970a149543543851e355"
+    },
+    "evidence_id": "EV-154750FB",
+    "case_id": "CASE-0F798C",
+    "filename": "replyto_mismatch.eml",
+    "file_size": 1105,
+    "sha256": "e9231c577bdc685990f14a9174dbe62a822f4a9078a7497d9c6815991a4e2593",
+    "md5": "e264f25cfb0534cc631cffcc10673c9e",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-154750FB_replyto_mismatch.eml",
+    "uploaded_at": "2026-09-28 16:34:18 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  {
+    "_id": {
+      "$oid": "6aba970b149543543851e35b"
+    },
+    "evidence_id": "EV-201170A6",
+    "case_id": "CASE-4623A4",
+    "filename": "normal_email.eml",
+    "file_size": 2203,
+    "sha256": "e29d9a71dc79422a7222af552ac8d3087224c119f3fbb2ec4c50bd297c4132e0",
+    "md5": "e3ed29dd63065ad7b60c1b7e034aca0b",
+    "storage_path": "D:\\MAILTRACE\\evidence_store\\EV-201170A6_normal_email.eml",
+    "uploaded_at": "2026-09-28 16:34:19 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  }
+]

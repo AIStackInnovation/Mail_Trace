@@ -1,0 +1,26 @@
+Received: from mail-direct.legit-brand.test (mail-direct.legit-brand.test [203.0.113.77])
+	by mx.receiver-corp.test (Postfix) with ESMTPS id 9ZzYyXxWwVv1
+	for <employee@receiver-corp.test>; Thu, 13 Aug 2026 16:40:15 +0000 (UTC)
+Authentication-Results: mx.receiver-corp.test;
+	dkim=pass header.i=@legit-brand.test;
+	spf=pass
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;
+	h=from:reply-to:to:subject:date:message-id;
+	b=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=
+From: Customer Support <support@legit-brand.test>
+Reply-To: external-helpdesk-collector@redirect-phish.test
+To: Employee <employee@receiver-corp.test>
+Subject: Regarding Your Helpdesk Ticket #88491
+Date: Thu, 13 Aug 2026 16:39:50 +0000
+Message-ID: <TICKET-88491@legit-brand.test>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+We received your inquiry regarding account configuration. 
+Please reply to this email with your updated account reference information so our third-party support desk can process your request.
+
+Kind regards,
+Helpdesk Support Team

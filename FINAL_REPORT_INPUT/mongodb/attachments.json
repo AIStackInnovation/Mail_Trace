@@ -1,0 +1,87 @@
+[
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a557012d"
+    },
+    "filename": "Overdue_Invoice_Payment.exe",
+    "file_extension": ".exe",
+    "mime_type": "application/x-msdownload",
+    "size": 183,
+    "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+    "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+    "detected_type": "Windows Executable/DLL",
+    "is_extension_mismatch": false,
+    "is_executable_or_script": true,
+    "attachment_id": "ATT-9FE99327",
+    "evidence_id": "EV-19C0A27D",
+    "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\""
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a87fe"
+    },
+    "filename": "Overdue_Invoice_Payment.exe",
+    "file_extension": ".exe",
+    "mime_type": "application/x-msdownload",
+    "size": 183,
+    "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+    "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+    "detected_type": "Windows Executable/DLL",
+    "is_extension_mismatch": false,
+    "is_executable_or_script": true,
+    "attachment_id": "ATT-497FE3C2",
+    "evidence_id": "EV-05602DD1",
+    "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\""
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e345"
+    },
+    "filename": "Overdue_Invoice_Payment.exe",
+    "file_extension": ".exe",
+    "mime_type": "application/x-msdownload",
+    "size": 183,
+    "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+    "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+    "detected_type": "Windows Executable/DLL",
+    "is_extension_mismatch": false,
+    "is_executable_or_script": true,
+    "attachment_id": "ATT-71123AA2",
+    "evidence_id": "EV-A17706BD",
+    "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\""
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e350"
+    },
+    "filename": "Signed_Agreement.pdf",
+    "file_extension": ".pdf",
+    "mime_type": "application/pdf",
+    "size": 91,
+    "sha256": "ea2b29cf12b87d293a39e4944b017b4a61ec577f934946da1312b5f0111f3071",
+    "md5": "f4fa37b28072285d47291d156d8ddab8",
+    "detected_type": "ZIP Archive / Office XML",
+    "is_extension_mismatch": true,
+    "is_executable_or_script": false,
+    "attachment_id": "ATT-B8CEEB5D",
+    "evidence_id": "EV-6BB39593",
+    "content_disposition": "attachment; filename=\"Signed_Agreement.pdf\""
+  },
+  {
+    "_id": {
+      "$oid": "6aba970b149543543851e35d"
+    },
+    "filename": "Q3_Roadmap_Summary.pdf",
+    "file_extension": ".pdf",
+    "mime_type": "application/pdf",
+    "size": 318,
+    "sha256": "a5c0d1adbf7af51ffeedb41c6b9b9556afa33349997a4319aab2525adff34899",
+    "md5": "3236bde9c5363a00388f0fdff5217da9",
+    "detected_type": "PDF Document",
+    "is_extension_mismatch": false,
+    "is_executable_or_script": false,
+    "attachment_id": "ATT-95CFA6EE",
+    "evidence_id": "EV-201170A6",
+    "content_disposition": "attachment; filename=\"Q3_Roadmap_Summary.pdf\""
+  }
+]

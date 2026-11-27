@@ -1,0 +1,49 @@
+Received: from mail-relay1.example.com (mail-relay1.example.com [198.51.100.12])
+	by mx.receiver-corp.test (Postfix) with ESMTPS id 4StLhN23dZz1
+	for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:15 +0000 (UTC)
+Received: from internal-client.example.com ([10.0.0.45])
+	by mail-relay1.example.com (Postfix) with ESMTP id 3XkLmN99z
+	for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:12 +0000 (UTC)
+Authentication-Results: mx.receiver-corp.test;
+	dkim=pass header.i=@example.com header.s=s2026;
+	spf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;
+	h=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;
+	b=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==
+From: Alice Smith <alice@example.com>
+To: Bob Jones <investigator@receiver-corp.test>
+Subject: Project Status Update - Q3 Milestones
+Date: Mon, 10 Aug 2026 09:30:10 +0000
+Message-ID: <CAD7m8Q3k_example_normal_01@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============73829104859182374=="
+
+--===============73829104859182374==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Bob,
+
+Here is the routine weekly status update regarding our Q3 milestone roadmap. 
+The team has finished sprint planning and will proceed according to schedule.
+
+Let me know if you have any questions.
+
+Best regards,
+Alice Smith
+Senior Project Manager
+example.com
+
+--===============73829104859182374==
+Content-Type: application/pdf; name="Q3_Roadmap_Summary.pdf"
+Content-Disposition: attachment; filename="Q3_Roadmap_Summary.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJcTl8uXrp/Og0MTGCjEgMCBvYmoKPDwgL1R5cGUgL0NhdGFsb2cgL1BhZ2Vz
+IDIgMCBSID4+CmVuZG9iagoyIDAgb2JqCjw8IC9UeXBlIC9QYWdlcyAvS2lkcyBbMyAwIFJd
+IC9Db3VudCAxID4+CmVuZG9iagozIDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAw
+IFIgPj4KZW5kb2JqCnhyZWYKMCA0CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAxOCAw
+MDAwMCBuIAowMDAwMDAwMDY5IDAwMDAwIG4gCjAwMDAwMDAxMjUgMDAwMDAgbiAKdHJhaWxl
+cgo8PCAvU2l6ZSA0IC9Sb290IDEgMCBSID4+CnN0YXJ0eHJlZgoxNzIKJSVFT0YK
+
+--===============73829104859182374==--

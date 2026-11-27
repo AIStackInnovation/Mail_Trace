@@ -1,0 +1,218 @@
+{
+  "case_id": "CASE-4623A4",
+  "evidence": {
+    "evidence_id": "EV-201170A6",
+    "case_id": "CASE-4623A4",
+    "filename": "normal_email.eml",
+    "file_size": 2203,
+    "sha256": "e29d9a71dc79422a7222af552ac8d3087224c119f3fbb2ec4c50bd297c4132e0",
+    "md5": "e3ed29dd63065ad7b60c1b7e034aca0b",
+    "uploaded_at": "2026-09-28 16:34:19 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  "email": {
+    "evidence_id": "EV-201170A6",
+    "case_id": "CASE-4623A4",
+    "from_address": "Alice Smith <alice@example.com>",
+    "from_name": null,
+    "from_domain": "example.com",
+    "to_addresses": [
+      "Bob Jones <investigator@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "",
+    "reply_to_domain": null,
+    "subject": "Project Status Update - Q3 Milestones",
+    "date_str": "Mon, 10 Aug 2026 09:30:10 +0000",
+    "message_id": "<CAD7m8Q3k_example_normal_01@example.com>",
+    "return_path": "",
+    "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@example.com header.s=s2026;\tspf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)",
+    "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;\th=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;\tb=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "multipart/mixed; boundary=\"===============73829104859182374==\"",
+    "body_plain": "Hi Bob,\n\nHere is the routine weekly status update regarding our Q3 milestone roadmap. \nThe team has finished sprint planning and will proceed according to schedule.\n\nLet me know if you have any questions.\n\nBest regards,\nAlice Smith\nSenior Project Manager\nexample.com\n",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from mail-relay1.example.com (mail-relay1.example.com [198.51.100.12])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 4StLhN23dZz1\n\tfor <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:15 +0000 (UTC)",
+      "category": "Routing Information",
+      "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+      "is_suspicious": false
+    },
+    {
+      "name": "Received",
+      "value": "from internal-client.example.com ([10.0.0.45])\n\tby mail-relay1.example.com (Postfix) with ESMTP id 3XkLmN99z\n\tfor <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:12 +0000 (UTC)",
+      "category": "Routing Information",
+      "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+      "is_suspicious": false
+    },
+    {
+      "name": "Authentication-Results",
+      "value": "mx.receiver-corp.test;\n\tdkim=pass header.i=@example.com header.s=s2026;\n\tspf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)",
+      "category": "Authentication Information",
+      "meaning": "Recorded results of automated cryptographic/DNS checks such as SPF, DKIM, DMARC, and ARC.",
+      "is_suspicious": false
+    },
+    {
+      "name": "DKIM-Signature",
+      "value": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;\n\th=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;\n\tb=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==",
+      "category": "Authentication Information",
+      "meaning": "Cryptographic digital signature header confirming email integrity and domain authorization.",
+      "is_suspicious": false
+    },
+    {
+      "name": "From",
+      "value": "Alice Smith <alice@example.com>",
+      "category": "Sender Information",
+      "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+      "is_suspicious": false
+    },
+    {
+      "name": "To",
+      "value": "Bob Jones <investigator@receiver-corp.test>",
+      "category": "Recipient Information",
+      "meaning": "Primary recipient(s) address list.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Subject",
+      "value": "Project Status Update - Q3 Milestones",
+      "category": "Technical Headers",
+      "meaning": "Topic or headline of the email communication.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Date",
+      "value": "Mon, 10 Aug 2026 09:30:10 +0000",
+      "category": "Technical Headers",
+      "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Message-ID",
+      "value": "<CAD7m8Q3k_example_normal_01@example.com>",
+      "category": "Technical Headers",
+      "meaning": "Globally unique identifier generated for this specific message instance.",
+      "is_suspicious": false
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0",
+      "category": "Technical Headers",
+      "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"===============73829104859182374==\"",
+      "category": "Technical Headers",
+      "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+      "is_suspicious": false
+    }
+  ],
+  "routing": [
+    {
+      "hop_number": 1,
+      "from_host": "internal-client.example.com",
+      "by_host": "mail-relay1.example.com",
+      "observed_ip": "10.0.0.45",
+      "timestamp": "Mon, 10 Aug 2026 09:30:12 +0000 (UTC)",
+      "protocol": "ESMTP",
+      "raw_header": "from internal-client.example.com ([10.0.0.45]) by mail-relay1.example.com (Postfix) with ESMTP id 3XkLmN99z for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:12 +0000 (UTC)"
+    },
+    {
+      "hop_number": 2,
+      "from_host": "mail-relay1.example.com",
+      "by_host": "mx.receiver-corp.test",
+      "observed_ip": "198.51.100.12",
+      "timestamp": "Mon, 10 Aug 2026 09:30:15 +0000 (UTC)",
+      "protocol": "ESMTPS",
+      "raw_header": "from mail-relay1.example.com (mail-relay1.example.com [198.51.100.12]) by mx.receiver-corp.test (Postfix) with ESMTPS id 4StLhN23dZz1 for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:15 +0000 (UTC)"
+    }
+  ],
+  "attachments": [
+    {
+      "attachment_id": "ATT-95CFA6EE",
+      "evidence_id": "EV-201170A6",
+      "filename": "Q3_Roadmap_Summary.pdf",
+      "file_extension": ".pdf",
+      "mime_type": "application/pdf",
+      "size": 318,
+      "sha256": "a5c0d1adbf7af51ffeedb41c6b9b9556afa33349997a4319aab2525adff34899",
+      "md5": "3236bde9c5363a00388f0fdff5217da9",
+      "detected_type": "PDF Document",
+      "is_extension_mismatch": false,
+      "is_executable_or_script": false,
+      "content_disposition": "attachment; filename=\"Q3_Roadmap_Summary.pdf\""
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": "EVT-001",
+      "timestamp": "2026-08-10 09:30:10 +0000",
+      "title": "Email Message Origination",
+      "description": "Message was composed and timestamped by the sending client.",
+      "category": "email_date",
+      "source": "Date Header",
+      "order": 1
+    },
+    {
+      "event_id": "EVT-002",
+      "timestamp": "2026-08-10 09:30:12 +0000",
+      "title": "MTA Relay Transfer (Hop 1)",
+      "description": "Transferred from 'internal-client.example.com' to 'mail-relay1.example.com' [Observed IP: 10.0.0.45].",
+      "category": "routing_hop",
+      "source": "Received Header #1",
+      "order": 2
+    },
+    {
+      "event_id": "EVT-003",
+      "timestamp": "2026-08-10 09:30:15 +0000",
+      "title": "MTA Relay Transfer (Hop 2)",
+      "description": "Transferred from 'mail-relay1.example.com' to 'mx.receiver-corp.test' [Observed IP: 198.51.100.12].",
+      "category": "routing_hop",
+      "source": "Received Header #2",
+      "order": 3
+    },
+    {
+      "event_id": "EVT-004",
+      "timestamp": "2026-09-28 16:34:19 UTC",
+      "title": "Forensic Evidence Acquisition",
+      "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+      "category": "evidence_upload",
+      "source": "Investigator Ingestion",
+      "order": 4
+    },
+    {
+      "event_id": "EVT-005",
+      "timestamp": "2026-09-28 16:34:19 UTC",
+      "title": "Automated Forensic Analysis Completed",
+      "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+      "category": "analysis",
+      "source": "MailTrace Engine",
+      "order": 5
+    }
+  ],
+  "indicators": [],
+  "risk_score": {
+    "total_score": 0,
+    "severity": "Low",
+    "score_breakdown": [],
+    "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+  },
+  "body_analysis": {
+    "urls": [],
+    "domains": [],
+    "email_addresses": [],
+    "suspicious_keywords": []
+  },
+  "summary_findings": "Analyzed email 'Project Status Update - Q3 Milestones' originating from 'Alice Smith <alice@example.com>'. Assigned Risk Score is 0/100 (Low Severity) across 0 heuristic indicators. Identified 1 attachment(s) and reconstructed 2 mail transfer hop(s)."
+}

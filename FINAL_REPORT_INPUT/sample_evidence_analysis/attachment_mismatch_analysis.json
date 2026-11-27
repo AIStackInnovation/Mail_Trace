@@ -1,0 +1,209 @@
+{
+  "case_id": "CASE-68AA41",
+  "evidence": {
+    "evidence_id": "EV-6BB39593",
+    "case_id": "CASE-68AA41",
+    "filename": "attachment_mismatch.eml",
+    "file_size": 1145,
+    "sha256": "3787d9b42cf65d77f9317f82b2e085f48dfb51b117a1d0b788f1bd35fd2bc53a",
+    "md5": "63a1931014f0732412b0ce514ef48024",
+    "uploaded_at": "2026-09-28 16:34:17 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  "email": {
+    "evidence_id": "EV-6BB39593",
+    "case_id": "CASE-68AA41",
+    "from_address": "Vendor Billing <invoices@vendor-docs.test>",
+    "from_name": null,
+    "from_domain": "vendor-docs.test",
+    "to_addresses": [
+      "Purchasing <purchasing@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "",
+    "reply_to_domain": null,
+    "subject": "Scanned Contract Agreement - August 2026",
+    "date_str": "Wed, 12 Aug 2026 11:19:40 +0000",
+    "message_id": "<DOC-MISMATCH-98172@vendor-docs.test>",
+    "return_path": "",
+    "authentication_results": "",
+    "dkim_signature": "",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "multipart/mixed; boundary=\"===============55443322110099887==\"",
+    "body_plain": "Dear Team,\n\nAttached is the scanned PDF copy of the renewed service agreement for your review.\n\nThanks,\nVendor Billing Team\n",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from mail.vendor-docs.test (mail.vendor-docs.test [198.51.100.50])\n\tby mx.receiver-corp.test (Postfix) with ESMTP id 1AaBbCcDdEe1\n\tfor <purchasing@receiver-corp.test>; Wed, 12 Aug 2026 11:20:00 +0000 (UTC)",
+      "category": "Routing Information",
+      "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+      "is_suspicious": false
+    },
+    {
+      "name": "From",
+      "value": "Vendor Billing <invoices@vendor-docs.test>",
+      "category": "Sender Information",
+      "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+      "is_suspicious": false
+    },
+    {
+      "name": "To",
+      "value": "Purchasing <purchasing@receiver-corp.test>",
+      "category": "Recipient Information",
+      "meaning": "Primary recipient(s) address list.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Subject",
+      "value": "Scanned Contract Agreement - August 2026",
+      "category": "Technical Headers",
+      "meaning": "Topic or headline of the email communication.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Date",
+      "value": "Wed, 12 Aug 2026 11:19:40 +0000",
+      "category": "Technical Headers",
+      "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Message-ID",
+      "value": "<DOC-MISMATCH-98172@vendor-docs.test>",
+      "category": "Technical Headers",
+      "meaning": "Globally unique identifier generated for this specific message instance.",
+      "is_suspicious": false
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0",
+      "category": "Technical Headers",
+      "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Content-Type",
+      "value": "multipart/mixed; boundary=\"===============55443322110099887==\"",
+      "category": "Technical Headers",
+      "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+      "is_suspicious": false
+    }
+  ],
+  "routing": [
+    {
+      "hop_number": 1,
+      "from_host": "mail.vendor-docs.test",
+      "by_host": "mx.receiver-corp.test",
+      "observed_ip": "198.51.100.50",
+      "timestamp": "Wed, 12 Aug 2026 11:20:00 +0000 (UTC)",
+      "protocol": "ESMTP",
+      "raw_header": "from mail.vendor-docs.test (mail.vendor-docs.test [198.51.100.50]) by mx.receiver-corp.test (Postfix) with ESMTP id 1AaBbCcDdEe1 for <purchasing@receiver-corp.test>; Wed, 12 Aug 2026 11:20:00 +0000 (UTC)"
+    }
+  ],
+  "attachments": [
+    {
+      "attachment_id": "ATT-B8CEEB5D",
+      "evidence_id": "EV-6BB39593",
+      "filename": "Signed_Agreement.pdf",
+      "file_extension": ".pdf",
+      "mime_type": "application/pdf",
+      "size": 91,
+      "sha256": "ea2b29cf12b87d293a39e4944b017b4a61ec577f934946da1312b5f0111f3071",
+      "md5": "f4fa37b28072285d47291d156d8ddab8",
+      "detected_type": "ZIP Archive / Office XML",
+      "is_extension_mismatch": true,
+      "is_executable_or_script": false,
+      "content_disposition": "attachment; filename=\"Signed_Agreement.pdf\""
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": "EVT-001",
+      "timestamp": "2026-08-12 11:19:40 +0000",
+      "title": "Email Message Origination",
+      "description": "Message was composed and timestamped by the sending client.",
+      "category": "email_date",
+      "source": "Date Header",
+      "order": 1
+    },
+    {
+      "event_id": "EVT-002",
+      "timestamp": "2026-08-12 11:20:00 +0000",
+      "title": "MTA Relay Transfer (Hop 1)",
+      "description": "Transferred from 'mail.vendor-docs.test' to 'mx.receiver-corp.test' [Observed IP: 198.51.100.50].",
+      "category": "routing_hop",
+      "source": "Received Header #1",
+      "order": 2
+    },
+    {
+      "event_id": "EVT-003",
+      "timestamp": "2026-09-28 16:34:17 UTC",
+      "title": "Forensic Evidence Acquisition",
+      "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+      "category": "evidence_upload",
+      "source": "Investigator Ingestion",
+      "order": 3
+    },
+    {
+      "event_id": "EVT-004",
+      "timestamp": "2026-09-28 16:34:17 UTC",
+      "title": "Automated Forensic Analysis Completed",
+      "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+      "category": "analysis",
+      "source": "MailTrace Engine",
+      "order": 4
+    }
+  ],
+  "indicators": [
+    {
+      "rule_id": "RULE-04",
+      "name": "Attachment Extension vs Content Mismatch",
+      "severity": "High",
+      "score": 25,
+      "explanation": "Forensic signature inspection revealed that the attachment byte magic headers contradict the declared file extension.",
+      "evidence_support": "Mismatch detected: Signed_Agreement.pdf (claimed: .pdf, actual: ZIP Archive / Office XML)"
+    },
+    {
+      "rule_id": "RULE-05",
+      "name": "Authentication Metadata Unavailable / Incomplete",
+      "severity": "Low",
+      "score": 10,
+      "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+      "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent."
+    }
+  ],
+  "risk_score": {
+    "total_score": 35,
+    "severity": "Moderate",
+    "score_breakdown": [
+      {
+        "rule_id": "RULE-04",
+        "name": "Attachment Extension vs Content Mismatch",
+        "points": 25,
+        "severity": "High"
+      },
+      {
+        "rule_id": "RULE-05",
+        "name": "Authentication Metadata Unavailable / Incomplete",
+        "points": 10,
+        "severity": "Low"
+      }
+    ],
+    "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+  },
+  "body_analysis": {
+    "urls": [],
+    "domains": [],
+    "email_addresses": [],
+    "suspicious_keywords": []
+  },
+  "summary_findings": "Analyzed email 'Scanned Contract Agreement - August 2026' originating from 'Vendor Billing <invoices@vendor-docs.test>'. Assigned Risk Score is 35/100 (Moderate Severity) across 2 heuristic indicators. Identified 1 attachment(s) and reconstructed 1 mail transfer hop(s). ALERT: Detected attachment signature/extension mismatch."
+}

@@ -1,0 +1,45 @@
+Received: from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88])
+	by mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2
+	for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)
+Received: from unknown-origin.net ([192.0.2.144])
+	by relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b
+	for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)
+Received: from bot-node.darkrelay.test ([198.51.100.99])
+	by unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)
+Received: from client-gateway.proxy.test ([198.51.100.222])
+	by bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)
+Received: from dialup-node.isp.test ([203.0.113.12])
+	by client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)
+From: "Corporate Accounts Billing" <billing-security@bank-notices.test>
+Reply-To: recovery-funds@external-dropzone.test
+To: Accounting Dept <accounting@receiver-corp.test>
+Subject: URGENT: Verify Account Immediately - Wire Transfer Payment Required
+Date: Tue, 11 Aug 2026 14:14:50 +0000
+Message-ID: <INV-2026-SUSP-991203@darkrelay.test>
+X-Mailer: DarkMassMailer Pro v3.1
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============99887766554433221=="
+
+--===============99887766554433221==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+FINAL NOTICE:
+
+Your company corporate banking profile has an overdue invoice attached that requires immediate action.
+Failure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.
+
+Please review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.
+
+Accounts Security Team
+--===============99887766554433221==
+Content-Type: application/x-msdownload; name="Overdue_Invoice_Payment.exe"
+Content-Disposition: attachment; filename="Overdue_Invoice_Payment.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAyAAAAA4fug4AtAnNIbgBTM0hVGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9T
+IG1vZGUuDQ0KJAAAAAAAAABQRQAATAEDAAAAAAAAAAAAAAAAAAAAAAAAOAADAgELAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAA
+
+--===============99887766554433221==--

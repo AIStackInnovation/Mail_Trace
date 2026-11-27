@@ -1,0 +1,266 @@
+[
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a557012e"
+    },
+    "rule_id": "RULE-01",
+    "name": "Reply-To Address Mismatch",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+    "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a557012f"
+    },
+    "rule_id": "RULE-02",
+    "name": "Cross-Domain Reply Routing",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+    "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a5570130"
+    },
+    "rule_id": "RULE-03",
+    "name": "Potentially Dangerous Attachment Extension",
+    "severity": "High",
+    "score": 25,
+    "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+    "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a5570131"
+    },
+    "rule_id": "RULE-05",
+    "name": "Authentication Metadata Unavailable / Incomplete",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+    "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent.",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a5570132"
+    },
+    "rule_id": "RULE-06",
+    "name": "Elevated Relay Transit Hop Count",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+    "evidence_support": "Recorded hop count: 5 Mail Transfer Agents.",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a5570133"
+    },
+    "rule_id": "RULE-07",
+    "name": "Urgency / Social-Engineering Heuristic Trigger",
+    "severity": "Medium",
+    "score": 15,
+    "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+    "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required",
+    "evidence_id": "EV-19C0A27D"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a87ff"
+    },
+    "rule_id": "RULE-01",
+    "name": "Reply-To Address Mismatch",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+    "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8800"
+    },
+    "rule_id": "RULE-02",
+    "name": "Cross-Domain Reply Routing",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+    "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8801"
+    },
+    "rule_id": "RULE-03",
+    "name": "Potentially Dangerous Attachment Extension",
+    "severity": "High",
+    "score": 25,
+    "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+    "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8802"
+    },
+    "rule_id": "RULE-05",
+    "name": "Authentication Metadata Unavailable / Incomplete",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+    "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent.",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8803"
+    },
+    "rule_id": "RULE-06",
+    "name": "Elevated Relay Transit Hop Count",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+    "evidence_support": "Recorded hop count: 5 Mail Transfer Agents.",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8804"
+    },
+    "rule_id": "RULE-07",
+    "name": "Urgency / Social-Engineering Heuristic Trigger",
+    "severity": "Medium",
+    "score": 15,
+    "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+    "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required",
+    "evidence_id": "EV-05602DD1"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e346"
+    },
+    "rule_id": "RULE-01",
+    "name": "Reply-To Address Mismatch",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+    "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e347"
+    },
+    "rule_id": "RULE-02",
+    "name": "Cross-Domain Reply Routing",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+    "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e348"
+    },
+    "rule_id": "RULE-03",
+    "name": "Potentially Dangerous Attachment Extension",
+    "severity": "High",
+    "score": 25,
+    "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+    "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e349"
+    },
+    "rule_id": "RULE-05",
+    "name": "Authentication Metadata Unavailable / Incomplete",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+    "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent.",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e34a"
+    },
+    "rule_id": "RULE-06",
+    "name": "Elevated Relay Transit Hop Count",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+    "evidence_support": "Recorded hop count: 5 Mail Transfer Agents.",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e34b"
+    },
+    "rule_id": "RULE-07",
+    "name": "Urgency / Social-Engineering Heuristic Trigger",
+    "severity": "Medium",
+    "score": 15,
+    "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+    "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required",
+    "evidence_id": "EV-A17706BD"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e351"
+    },
+    "rule_id": "RULE-04",
+    "name": "Attachment Extension vs Content Mismatch",
+    "severity": "High",
+    "score": 25,
+    "explanation": "Forensic signature inspection revealed that the attachment byte magic headers contradict the declared file extension.",
+    "evidence_support": "Mismatch detected: Signed_Agreement.pdf (claimed: .pdf, actual: ZIP Archive / Office XML)",
+    "evidence_id": "EV-6BB39593"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e352"
+    },
+    "rule_id": "RULE-05",
+    "name": "Authentication Metadata Unavailable / Incomplete",
+    "severity": "Low",
+    "score": 10,
+    "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+    "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent.",
+    "evidence_id": "EV-6BB39593"
+  },
+  {
+    "_id": {
+      "$oid": "6aba970a149543543851e357"
+    },
+    "rule_id": "RULE-01",
+    "name": "Reply-To Address Mismatch",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+    "evidence_support": "From: 'Customer Support <support@legit-brand.test>' vs Reply-To: 'external-helpdesk-collector@redirect-phish.test'",
+    "evidence_id": "EV-154750FB"
+  },
+  {
+    "_id": {
+      "$oid": "6aba970a149543543851e358"
+    },
+    "rule_id": "RULE-02",
+    "name": "Cross-Domain Reply Routing",
+    "severity": "Medium",
+    "score": 20,
+    "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+    "evidence_support": "Sender Domain: 'legit-brand.test' vs Reply-To Domain: 'redirect-phish.test'",
+    "evidence_id": "EV-154750FB"
+  }
+]

@@ -1,0 +1,1860 @@
+[
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a5570134"
+    },
+    "case_id": "CASE-C3BC20",
+    "evidence_id": "EV-19C0A27D",
+    "risk_score": 100,
+    "severity": "Critical",
+    "findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address.",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-19C0A27D",
+        "case_id": "CASE-C3BC20",
+        "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+        "from_domain": "bank-notices.test",
+        "to_addresses": [
+          "Accounting Dept <accounting@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "recovery-funds@external-dropzone.test",
+        "reply_to_domain": "external-dropzone.test",
+        "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+        "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+        "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+        "return_path": "",
+        "authentication_results": "",
+        "dkim_signature": "",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "DarkMassMailer Pro v3.1",
+        "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+        "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+        "body_html_sanitized": "",
+        "is_multipart": true,
+        "parts_count": 3,
+        "_id": {
+          "$oid": "6aba9202453f37c2a557012c"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from unknown-origin.net ([192.0.2.144])\n\tby relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from bot-node.darkrelay.test ([198.51.100.99])\n\tby unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from client-gateway.proxy.test ([198.51.100.222])\n\tby bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from dialup-node.isp.test ([203.0.113.12])\n\tby client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "\"Corporate Accounts Billing\" <billing-security@bank-notices.test>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Reply-To",
+          "value": "recovery-funds@external-dropzone.test",
+          "category": "Technical Headers",
+          "meaning": "The designated email address where recipient replies should be routed.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Accounting Dept <accounting@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 11 Aug 2026 14:14:50 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<INV-2026-SUSP-991203@darkrelay.test>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "X-Mailer",
+          "value": "DarkMassMailer Pro v3.1",
+          "category": "Technical Headers",
+          "meaning": "Application or script used to generate the message.",
+          "is_suspicious": true
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "dialup-node.isp.test",
+          "by_host": "client-gateway.proxy.test",
+          "observed_ip": "203.0.113.12",
+          "timestamp": "Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from dialup-node.isp.test ([203.0.113.12]) by client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)"
+        },
+        {
+          "hop_number": 2,
+          "from_host": "client-gateway.proxy.test",
+          "by_host": "bot-node.darkrelay.test",
+          "observed_ip": "198.51.100.222",
+          "timestamp": "Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from client-gateway.proxy.test ([198.51.100.222]) by bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)"
+        },
+        {
+          "hop_number": 3,
+          "from_host": "bot-node.darkrelay.test",
+          "by_host": "unknown-origin.net",
+          "observed_ip": "198.51.100.99",
+          "timestamp": "Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from bot-node.darkrelay.test ([198.51.100.99]) by unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)"
+        },
+        {
+          "hop_number": 4,
+          "from_host": "unknown-origin.net",
+          "by_host": "relay-host.suspicious-net.test",
+          "observed_ip": "192.0.2.144",
+          "timestamp": "Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "protocol": "ESMTP",
+          "raw_header": "from unknown-origin.net ([192.0.2.144]) by relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)"
+        },
+        {
+          "hop_number": 5,
+          "from_host": "relay-host.suspicious-net.test",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "203.0.113.88",
+          "timestamp": "Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "protocol": "ESMTPS",
+          "raw_header": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88]) by mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2 for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Overdue_Invoice_Payment.exe",
+          "file_extension": ".exe",
+          "mime_type": "application/x-msdownload",
+          "size": 183,
+          "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+          "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+          "detected_type": "Windows Executable/DLL",
+          "is_extension_mismatch": false,
+          "is_executable_or_script": true,
+          "attachment_id": "ATT-9FE99327",
+          "evidence_id": "EV-19C0A27D",
+          "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\"",
+          "_id": {
+            "$oid": "6aba9202453f37c2a557012d"
+          }
+        }
+      ],
+      "indicators": [
+        {
+          "rule_id": "RULE-01",
+          "name": "Reply-To Address Mismatch",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+          "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-02",
+          "name": "Cross-Domain Reply Routing",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+          "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-03",
+          "name": "Potentially Dangerous Attachment Extension",
+          "severity": "High",
+          "score": 25,
+          "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+          "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe"
+        },
+        {
+          "rule_id": "RULE-05",
+          "name": "Authentication Metadata Unavailable / Incomplete",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+          "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent."
+        },
+        {
+          "rule_id": "RULE-06",
+          "name": "Elevated Relay Transit Hop Count",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+          "evidence_support": "Recorded hop count: 5 Mail Transfer Agents."
+        },
+        {
+          "rule_id": "RULE-07",
+          "name": "Urgency / Social-Engineering Heuristic Trigger",
+          "severity": "Medium",
+          "score": 15,
+          "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+          "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required"
+        }
+      ],
+      "risk_score": {
+        "total_score": 100,
+        "severity": "Critical",
+        "score_breakdown": [
+          {
+            "rule_id": "RULE-01",
+            "name": "Reply-To Address Mismatch",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-02",
+            "name": "Cross-Domain Reply Routing",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-03",
+            "name": "Potentially Dangerous Attachment Extension",
+            "points": 25,
+            "severity": "High"
+          },
+          {
+            "rule_id": "RULE-05",
+            "name": "Authentication Metadata Unavailable / Incomplete",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-06",
+            "name": "Elevated Relay Transit Hop Count",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-07",
+            "name": "Urgency / Social-Engineering Heuristic Trigger",
+            "points": 15,
+            "severity": "Medium"
+          }
+        ],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-11 14:14:50 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-11 14:15:00 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'dialup-node.isp.test' to 'client-gateway.proxy.test' [Observed IP: 203.0.113.12].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-08-11 14:15:05 +0000",
+          "title": "MTA Relay Transfer (Hop 2)",
+          "description": "Transferred from 'client-gateway.proxy.test' to 'bot-node.darkrelay.test' [Observed IP: 198.51.100.222].",
+          "category": "routing_hop",
+          "source": "Received Header #2",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-08-11 14:15:10 +0000",
+          "title": "MTA Relay Transfer (Hop 3)",
+          "description": "Transferred from 'bot-node.darkrelay.test' to 'unknown-origin.net' [Observed IP: 198.51.100.99].",
+          "category": "routing_hop",
+          "source": "Received Header #3",
+          "order": 4
+        },
+        {
+          "event_id": "EVT-005",
+          "timestamp": "2026-08-11 14:15:18 +0000",
+          "title": "MTA Relay Transfer (Hop 4)",
+          "description": "Transferred from 'unknown-origin.net' to 'relay-host.suspicious-net.test' [Observed IP: 192.0.2.144].",
+          "category": "routing_hop",
+          "source": "Received Header #4",
+          "order": 5
+        },
+        {
+          "event_id": "EVT-006",
+          "timestamp": "2026-08-11 14:15:22 +0000",
+          "title": "MTA Relay Transfer (Hop 5)",
+          "description": "Transferred from 'relay-host.suspicious-net.test' to 'mx.receiver-corp.test' [Observed IP: 203.0.113.88].",
+          "category": "routing_hop",
+          "source": "Received Header #5",
+          "order": 6
+        },
+        {
+          "event_id": "EVT-007",
+          "timestamp": "2026-09-28 16:12:50 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 7
+        },
+        {
+          "event_id": "EVT-008",
+          "timestamp": "2026-09-28 16:12:50 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 8
+        }
+      ],
+      "body_analysis": {
+        "urls": [
+          {
+            "url": "http://secure-verify-update.phish-domain.test/login",
+            "domain": "secure-verify-update.phish-domain.test",
+            "context": "...invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.  Account..."
+          }
+        ],
+        "domains": [
+          "secure-verify-update.phish-domain.test"
+        ],
+        "email_addresses": [],
+        "suspicious_keywords": [
+          "confirm identity",
+          "final notice",
+          "immediately",
+          "invoice attached",
+          "overdue",
+          "payment required",
+          "verify account",
+          "wire transfer"
+        ]
+      },
+      "summary_findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address."
+    },
+    "created_at": "2026-09-28 16:12:50 UTC"
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a8805"
+    },
+    "case_id": "CASE-7DACF2",
+    "evidence_id": "EV-05602DD1",
+    "risk_score": 100,
+    "severity": "Critical",
+    "findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address.",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-05602DD1",
+        "case_id": "CASE-7DACF2",
+        "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+        "from_domain": "bank-notices.test",
+        "to_addresses": [
+          "Accounting Dept <accounting@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "recovery-funds@external-dropzone.test",
+        "reply_to_domain": "external-dropzone.test",
+        "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+        "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+        "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+        "return_path": "",
+        "authentication_results": "",
+        "dkim_signature": "",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "DarkMassMailer Pro v3.1",
+        "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+        "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+        "body_html_sanitized": "",
+        "is_multipart": true,
+        "parts_count": 3,
+        "_id": {
+          "$oid": "6aba93c474b593cdaf5a87fd"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from unknown-origin.net ([192.0.2.144])\n\tby relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from bot-node.darkrelay.test ([198.51.100.99])\n\tby unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from client-gateway.proxy.test ([198.51.100.222])\n\tby bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from dialup-node.isp.test ([203.0.113.12])\n\tby client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "\"Corporate Accounts Billing\" <billing-security@bank-notices.test>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Reply-To",
+          "value": "recovery-funds@external-dropzone.test",
+          "category": "Technical Headers",
+          "meaning": "The designated email address where recipient replies should be routed.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Accounting Dept <accounting@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 11 Aug 2026 14:14:50 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<INV-2026-SUSP-991203@darkrelay.test>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "X-Mailer",
+          "value": "DarkMassMailer Pro v3.1",
+          "category": "Technical Headers",
+          "meaning": "Application or script used to generate the message.",
+          "is_suspicious": true
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "dialup-node.isp.test",
+          "by_host": "client-gateway.proxy.test",
+          "observed_ip": "203.0.113.12",
+          "timestamp": "Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from dialup-node.isp.test ([203.0.113.12]) by client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)"
+        },
+        {
+          "hop_number": 2,
+          "from_host": "client-gateway.proxy.test",
+          "by_host": "bot-node.darkrelay.test",
+          "observed_ip": "198.51.100.222",
+          "timestamp": "Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from client-gateway.proxy.test ([198.51.100.222]) by bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)"
+        },
+        {
+          "hop_number": 3,
+          "from_host": "bot-node.darkrelay.test",
+          "by_host": "unknown-origin.net",
+          "observed_ip": "198.51.100.99",
+          "timestamp": "Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from bot-node.darkrelay.test ([198.51.100.99]) by unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)"
+        },
+        {
+          "hop_number": 4,
+          "from_host": "unknown-origin.net",
+          "by_host": "relay-host.suspicious-net.test",
+          "observed_ip": "192.0.2.144",
+          "timestamp": "Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "protocol": "ESMTP",
+          "raw_header": "from unknown-origin.net ([192.0.2.144]) by relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)"
+        },
+        {
+          "hop_number": 5,
+          "from_host": "relay-host.suspicious-net.test",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "203.0.113.88",
+          "timestamp": "Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "protocol": "ESMTPS",
+          "raw_header": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88]) by mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2 for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Overdue_Invoice_Payment.exe",
+          "file_extension": ".exe",
+          "mime_type": "application/x-msdownload",
+          "size": 183,
+          "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+          "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+          "detected_type": "Windows Executable/DLL",
+          "is_extension_mismatch": false,
+          "is_executable_or_script": true,
+          "attachment_id": "ATT-497FE3C2",
+          "evidence_id": "EV-05602DD1",
+          "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\"",
+          "_id": {
+            "$oid": "6aba93c474b593cdaf5a87fe"
+          }
+        }
+      ],
+      "indicators": [
+        {
+          "rule_id": "RULE-01",
+          "name": "Reply-To Address Mismatch",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+          "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-02",
+          "name": "Cross-Domain Reply Routing",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+          "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-03",
+          "name": "Potentially Dangerous Attachment Extension",
+          "severity": "High",
+          "score": 25,
+          "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+          "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe"
+        },
+        {
+          "rule_id": "RULE-05",
+          "name": "Authentication Metadata Unavailable / Incomplete",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+          "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent."
+        },
+        {
+          "rule_id": "RULE-06",
+          "name": "Elevated Relay Transit Hop Count",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+          "evidence_support": "Recorded hop count: 5 Mail Transfer Agents."
+        },
+        {
+          "rule_id": "RULE-07",
+          "name": "Urgency / Social-Engineering Heuristic Trigger",
+          "severity": "Medium",
+          "score": 15,
+          "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+          "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required"
+        }
+      ],
+      "risk_score": {
+        "total_score": 100,
+        "severity": "Critical",
+        "score_breakdown": [
+          {
+            "rule_id": "RULE-01",
+            "name": "Reply-To Address Mismatch",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-02",
+            "name": "Cross-Domain Reply Routing",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-03",
+            "name": "Potentially Dangerous Attachment Extension",
+            "points": 25,
+            "severity": "High"
+          },
+          {
+            "rule_id": "RULE-05",
+            "name": "Authentication Metadata Unavailable / Incomplete",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-06",
+            "name": "Elevated Relay Transit Hop Count",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-07",
+            "name": "Urgency / Social-Engineering Heuristic Trigger",
+            "points": 15,
+            "severity": "Medium"
+          }
+        ],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-11 14:14:50 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-11 14:15:00 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'dialup-node.isp.test' to 'client-gateway.proxy.test' [Observed IP: 203.0.113.12].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-08-11 14:15:05 +0000",
+          "title": "MTA Relay Transfer (Hop 2)",
+          "description": "Transferred from 'client-gateway.proxy.test' to 'bot-node.darkrelay.test' [Observed IP: 198.51.100.222].",
+          "category": "routing_hop",
+          "source": "Received Header #2",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-08-11 14:15:10 +0000",
+          "title": "MTA Relay Transfer (Hop 3)",
+          "description": "Transferred from 'bot-node.darkrelay.test' to 'unknown-origin.net' [Observed IP: 198.51.100.99].",
+          "category": "routing_hop",
+          "source": "Received Header #3",
+          "order": 4
+        },
+        {
+          "event_id": "EVT-005",
+          "timestamp": "2026-08-11 14:15:18 +0000",
+          "title": "MTA Relay Transfer (Hop 4)",
+          "description": "Transferred from 'unknown-origin.net' to 'relay-host.suspicious-net.test' [Observed IP: 192.0.2.144].",
+          "category": "routing_hop",
+          "source": "Received Header #4",
+          "order": 5
+        },
+        {
+          "event_id": "EVT-006",
+          "timestamp": "2026-08-11 14:15:22 +0000",
+          "title": "MTA Relay Transfer (Hop 5)",
+          "description": "Transferred from 'relay-host.suspicious-net.test' to 'mx.receiver-corp.test' [Observed IP: 203.0.113.88].",
+          "category": "routing_hop",
+          "source": "Received Header #5",
+          "order": 6
+        },
+        {
+          "event_id": "EVT-007",
+          "timestamp": "2026-09-28 16:20:20 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 7
+        },
+        {
+          "event_id": "EVT-008",
+          "timestamp": "2026-09-28 16:20:20 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 8
+        }
+      ],
+      "body_analysis": {
+        "urls": [
+          {
+            "url": "http://secure-verify-update.phish-domain.test/login",
+            "domain": "secure-verify-update.phish-domain.test",
+            "context": "...invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.  Account..."
+          }
+        ],
+        "domains": [
+          "secure-verify-update.phish-domain.test"
+        ],
+        "email_addresses": [],
+        "suspicious_keywords": [
+          "confirm identity",
+          "final notice",
+          "immediately",
+          "invoice attached",
+          "overdue",
+          "payment required",
+          "verify account",
+          "wire transfer"
+        ]
+      },
+      "summary_findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address."
+    },
+    "created_at": "2026-09-28 16:20:20 UTC"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e34c"
+    },
+    "case_id": "CASE-F58B64",
+    "evidence_id": "EV-A17706BD",
+    "risk_score": 100,
+    "severity": "Critical",
+    "findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address.",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-A17706BD",
+        "case_id": "CASE-F58B64",
+        "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+        "from_domain": "bank-notices.test",
+        "to_addresses": [
+          "Accounting Dept <accounting@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "recovery-funds@external-dropzone.test",
+        "reply_to_domain": "external-dropzone.test",
+        "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+        "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+        "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+        "return_path": "",
+        "authentication_results": "",
+        "dkim_signature": "",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "DarkMassMailer Pro v3.1",
+        "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+        "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+        "body_html_sanitized": "",
+        "is_multipart": true,
+        "parts_count": 3,
+        "_id": {
+          "$oid": "6aba9708149543543851e344"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from unknown-origin.net ([192.0.2.144])\n\tby relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b\n\tfor <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from bot-node.darkrelay.test ([198.51.100.99])\n\tby unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from client-gateway.proxy.test ([198.51.100.222])\n\tby bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from dialup-node.isp.test ([203.0.113.12])\n\tby client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "\"Corporate Accounts Billing\" <billing-security@bank-notices.test>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Reply-To",
+          "value": "recovery-funds@external-dropzone.test",
+          "category": "Technical Headers",
+          "meaning": "The designated email address where recipient replies should be routed.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Accounting Dept <accounting@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Tue, 11 Aug 2026 14:14:50 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<INV-2026-SUSP-991203@darkrelay.test>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "X-Mailer",
+          "value": "DarkMassMailer Pro v3.1",
+          "category": "Technical Headers",
+          "meaning": "Application or script used to generate the message.",
+          "is_suspicious": true
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "dialup-node.isp.test",
+          "by_host": "client-gateway.proxy.test",
+          "observed_ip": "203.0.113.12",
+          "timestamp": "Tue, 11 Aug 2026 14:15:00 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from dialup-node.isp.test ([203.0.113.12]) by client-gateway.proxy.test with SMTP id 1AzLkK88a; Tue, 11 Aug 2026 14:15:00 +0000 (UTC)"
+        },
+        {
+          "hop_number": 2,
+          "from_host": "client-gateway.proxy.test",
+          "by_host": "bot-node.darkrelay.test",
+          "observed_ip": "198.51.100.222",
+          "timestamp": "Tue, 11 Aug 2026 14:15:05 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from client-gateway.proxy.test ([198.51.100.222]) by bot-node.darkrelay.test with SMTP id 2BvNmM00x; Tue, 11 Aug 2026 14:15:05 +0000 (UTC)"
+        },
+        {
+          "hop_number": 3,
+          "from_host": "bot-node.darkrelay.test",
+          "by_host": "unknown-origin.net",
+          "observed_ip": "198.51.100.99",
+          "timestamp": "Tue, 11 Aug 2026 14:15:10 +0000 (UTC)",
+          "protocol": "SMTP",
+          "raw_header": "from bot-node.darkrelay.test ([198.51.100.99]) by unknown-origin.net with SMTP id 9XzLqP11v; Tue, 11 Aug 2026 14:15:10 +0000 (UTC)"
+        },
+        {
+          "hop_number": 4,
+          "from_host": "unknown-origin.net",
+          "by_host": "relay-host.suspicious-net.test",
+          "observed_ip": "192.0.2.144",
+          "timestamp": "Tue, 11 Aug 2026 14:15:18 +0000 (UTC)",
+          "protocol": "ESMTP",
+          "raw_header": "from unknown-origin.net ([192.0.2.144]) by relay-host.suspicious-net.test (Postfix) with ESMTP id 8LmKqZ44b for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:18 +0000 (UTC)"
+        },
+        {
+          "hop_number": 5,
+          "from_host": "relay-host.suspicious-net.test",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "203.0.113.88",
+          "timestamp": "Tue, 11 Aug 2026 14:15:22 +0000 (UTC)",
+          "protocol": "ESMTPS",
+          "raw_header": "from relay-host.suspicious-net.test (relay-host.suspicious-net.test [203.0.113.88]) by mx.receiver-corp.test (Postfix) with ESMTPS id 5TtKpM34eWw2 for <accounting@receiver-corp.test>; Tue, 11 Aug 2026 14:15:22 +0000 (UTC)"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Overdue_Invoice_Payment.exe",
+          "file_extension": ".exe",
+          "mime_type": "application/x-msdownload",
+          "size": 183,
+          "sha256": "1dc57b68de0f3f4a03a2b636b950ec826befd5b06bbb838e43b8caa974999cf3",
+          "md5": "fe07a13afcd6e0d21af3fe0703c17fa0",
+          "detected_type": "Windows Executable/DLL",
+          "is_extension_mismatch": false,
+          "is_executable_or_script": true,
+          "attachment_id": "ATT-71123AA2",
+          "evidence_id": "EV-A17706BD",
+          "content_disposition": "attachment; filename=\"Overdue_Invoice_Payment.exe\"",
+          "_id": {
+            "$oid": "6aba9708149543543851e345"
+          }
+        }
+      ],
+      "indicators": [
+        {
+          "rule_id": "RULE-01",
+          "name": "Reply-To Address Mismatch",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+          "evidence_support": "From: 'Corporate Accounts Billing <billing-security@bank-notices.test>' vs Reply-To: 'recovery-funds@external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-02",
+          "name": "Cross-Domain Reply Routing",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+          "evidence_support": "Sender Domain: 'bank-notices.test' vs Reply-To Domain: 'external-dropzone.test'"
+        },
+        {
+          "rule_id": "RULE-03",
+          "name": "Potentially Dangerous Attachment Extension",
+          "severity": "High",
+          "score": 25,
+          "explanation": "One or more attachments feature executable, binary, or script extensions capable of executing arbitrary code.",
+          "evidence_support": "Detected executable/script attachments: Overdue_Invoice_Payment.exe"
+        },
+        {
+          "rule_id": "RULE-05",
+          "name": "Authentication Metadata Unavailable / Incomplete",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+          "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent."
+        },
+        {
+          "rule_id": "RULE-06",
+          "name": "Elevated Relay Transit Hop Count",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "The email traversed an elevated number of intermediary relays, which may indicate multi-stage proxying or complex relaying.",
+          "evidence_support": "Recorded hop count: 5 Mail Transfer Agents."
+        },
+        {
+          "rule_id": "RULE-07",
+          "name": "Urgency / Social-Engineering Heuristic Trigger",
+          "severity": "Medium",
+          "score": 15,
+          "explanation": "Email text contains high-pressure or urgency phraseology often associated with social engineering and prompt action demands.",
+          "evidence_support": "Identified trigger terms: confirm identity, final notice, immediately, invoice attached, overdue, payment required"
+        }
+      ],
+      "risk_score": {
+        "total_score": 100,
+        "severity": "Critical",
+        "score_breakdown": [
+          {
+            "rule_id": "RULE-01",
+            "name": "Reply-To Address Mismatch",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-02",
+            "name": "Cross-Domain Reply Routing",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-03",
+            "name": "Potentially Dangerous Attachment Extension",
+            "points": 25,
+            "severity": "High"
+          },
+          {
+            "rule_id": "RULE-05",
+            "name": "Authentication Metadata Unavailable / Incomplete",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-06",
+            "name": "Elevated Relay Transit Hop Count",
+            "points": 10,
+            "severity": "Low"
+          },
+          {
+            "rule_id": "RULE-07",
+            "name": "Urgency / Social-Engineering Heuristic Trigger",
+            "points": 15,
+            "severity": "Medium"
+          }
+        ],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-11 14:14:50 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-11 14:15:00 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'dialup-node.isp.test' to 'client-gateway.proxy.test' [Observed IP: 203.0.113.12].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-08-11 14:15:05 +0000",
+          "title": "MTA Relay Transfer (Hop 2)",
+          "description": "Transferred from 'client-gateway.proxy.test' to 'bot-node.darkrelay.test' [Observed IP: 198.51.100.222].",
+          "category": "routing_hop",
+          "source": "Received Header #2",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-08-11 14:15:10 +0000",
+          "title": "MTA Relay Transfer (Hop 3)",
+          "description": "Transferred from 'bot-node.darkrelay.test' to 'unknown-origin.net' [Observed IP: 198.51.100.99].",
+          "category": "routing_hop",
+          "source": "Received Header #3",
+          "order": 4
+        },
+        {
+          "event_id": "EVT-005",
+          "timestamp": "2026-08-11 14:15:18 +0000",
+          "title": "MTA Relay Transfer (Hop 4)",
+          "description": "Transferred from 'unknown-origin.net' to 'relay-host.suspicious-net.test' [Observed IP: 192.0.2.144].",
+          "category": "routing_hop",
+          "source": "Received Header #4",
+          "order": 5
+        },
+        {
+          "event_id": "EVT-006",
+          "timestamp": "2026-08-11 14:15:22 +0000",
+          "title": "MTA Relay Transfer (Hop 5)",
+          "description": "Transferred from 'relay-host.suspicious-net.test' to 'mx.receiver-corp.test' [Observed IP: 203.0.113.88].",
+          "category": "routing_hop",
+          "source": "Received Header #5",
+          "order": 6
+        },
+        {
+          "event_id": "EVT-007",
+          "timestamp": "2026-09-28 16:34:16 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 7
+        },
+        {
+          "event_id": "EVT-008",
+          "timestamp": "2026-09-28 16:34:16 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 8
+        }
+      ],
+      "body_analysis": {
+        "urls": [
+          {
+            "url": "http://secure-verify-update.phish-domain.test/login",
+            "domain": "secure-verify-update.phish-domain.test",
+            "context": "...invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.  Account..."
+          }
+        ],
+        "domains": [
+          "secure-verify-update.phish-domain.test"
+        ],
+        "email_addresses": [],
+        "suspicious_keywords": [
+          "confirm identity",
+          "final notice",
+          "immediately",
+          "invoice attached",
+          "overdue",
+          "payment required",
+          "verify account",
+          "wire transfer"
+        ]
+      },
+      "summary_findings": "Analyzed email 'URGENT: Verify Account Immediately - Wire Transfer Payment Required' originating from 'Corporate Accounts Billing <billing-security@bank-notices.test>'. Assigned Risk Score is 100/100 (Critical Severity) across 6 heuristic indicators. Identified 1 attachment(s) and reconstructed 5 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address."
+    },
+    "created_at": "2026-09-28 16:34:16 UTC"
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e353"
+    },
+    "case_id": "CASE-68AA41",
+    "evidence_id": "EV-6BB39593",
+    "risk_score": 35,
+    "severity": "Moderate",
+    "findings": "Analyzed email 'Scanned Contract Agreement - August 2026' originating from 'Vendor Billing <invoices@vendor-docs.test>'. Assigned Risk Score is 35/100 (Moderate Severity) across 2 heuristic indicators. Identified 1 attachment(s) and reconstructed 1 mail transfer hop(s). ALERT: Detected attachment signature/extension mismatch.",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-6BB39593",
+        "case_id": "CASE-68AA41",
+        "from_address": "Vendor Billing <invoices@vendor-docs.test>",
+        "from_domain": "vendor-docs.test",
+        "to_addresses": [
+          "Purchasing <purchasing@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "",
+        "reply_to_domain": null,
+        "subject": "Scanned Contract Agreement - August 2026",
+        "date_str": "Wed, 12 Aug 2026 11:19:40 +0000",
+        "message_id": "<DOC-MISMATCH-98172@vendor-docs.test>",
+        "return_path": "",
+        "authentication_results": "",
+        "dkim_signature": "",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "",
+        "content_type": "multipart/mixed; boundary=\"===============55443322110099887==\"",
+        "body_plain": "Dear Team,\n\nAttached is the scanned PDF copy of the renewed service agreement for your review.\n\nThanks,\nVendor Billing Team\n",
+        "body_html_sanitized": "",
+        "is_multipart": true,
+        "parts_count": 3,
+        "_id": {
+          "$oid": "6aba9709149543543851e34f"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from mail.vendor-docs.test (mail.vendor-docs.test [198.51.100.50])\n\tby mx.receiver-corp.test (Postfix) with ESMTP id 1AaBbCcDdEe1\n\tfor <purchasing@receiver-corp.test>; Wed, 12 Aug 2026 11:20:00 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "Vendor Billing <invoices@vendor-docs.test>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Purchasing <purchasing@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "Scanned Contract Agreement - August 2026",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Wed, 12 Aug 2026 11:19:40 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<DOC-MISMATCH-98172@vendor-docs.test>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============55443322110099887==\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "mail.vendor-docs.test",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "198.51.100.50",
+          "timestamp": "Wed, 12 Aug 2026 11:20:00 +0000 (UTC)",
+          "protocol": "ESMTP",
+          "raw_header": "from mail.vendor-docs.test (mail.vendor-docs.test [198.51.100.50]) by mx.receiver-corp.test (Postfix) with ESMTP id 1AaBbCcDdEe1 for <purchasing@receiver-corp.test>; Wed, 12 Aug 2026 11:20:00 +0000 (UTC)"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Signed_Agreement.pdf",
+          "file_extension": ".pdf",
+          "mime_type": "application/pdf",
+          "size": 91,
+          "sha256": "ea2b29cf12b87d293a39e4944b017b4a61ec577f934946da1312b5f0111f3071",
+          "md5": "f4fa37b28072285d47291d156d8ddab8",
+          "detected_type": "ZIP Archive / Office XML",
+          "is_extension_mismatch": true,
+          "is_executable_or_script": false,
+          "attachment_id": "ATT-B8CEEB5D",
+          "evidence_id": "EV-6BB39593",
+          "content_disposition": "attachment; filename=\"Signed_Agreement.pdf\"",
+          "_id": {
+            "$oid": "6aba9709149543543851e350"
+          }
+        }
+      ],
+      "indicators": [
+        {
+          "rule_id": "RULE-04",
+          "name": "Attachment Extension vs Content Mismatch",
+          "severity": "High",
+          "score": 25,
+          "explanation": "Forensic signature inspection revealed that the attachment byte magic headers contradict the declared file extension.",
+          "evidence_support": "Mismatch detected: Signed_Agreement.pdf (claimed: .pdf, actual: ZIP Archive / Office XML)"
+        },
+        {
+          "rule_id": "RULE-05",
+          "name": "Authentication Metadata Unavailable / Incomplete",
+          "severity": "Low",
+          "score": 10,
+          "explanation": "No SPF, DKIM, or Authentication-Results headers were recorded in this email artifact.",
+          "evidence_support": "Standard email domain integrity headers (DKIM-Signature, Received-SPF, Authentication-Results) are absent."
+        }
+      ],
+      "risk_score": {
+        "total_score": 35,
+        "severity": "Moderate",
+        "score_breakdown": [
+          {
+            "rule_id": "RULE-04",
+            "name": "Attachment Extension vs Content Mismatch",
+            "points": 25,
+            "severity": "High"
+          },
+          {
+            "rule_id": "RULE-05",
+            "name": "Authentication Metadata Unavailable / Incomplete",
+            "points": 10,
+            "severity": "Low"
+          }
+        ],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-12 11:19:40 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-12 11:20:00 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'mail.vendor-docs.test' to 'mx.receiver-corp.test' [Observed IP: 198.51.100.50].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-09-28 16:34:17 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-09-28 16:34:17 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 4
+        }
+      ],
+      "body_analysis": {
+        "urls": [],
+        "domains": [],
+        "email_addresses": [],
+        "suspicious_keywords": []
+      },
+      "summary_findings": "Analyzed email 'Scanned Contract Agreement - August 2026' originating from 'Vendor Billing <invoices@vendor-docs.test>'. Assigned Risk Score is 35/100 (Moderate Severity) across 2 heuristic indicators. Identified 1 attachment(s) and reconstructed 1 mail transfer hop(s). ALERT: Detected attachment signature/extension mismatch."
+    },
+    "created_at": "2026-09-28 16:34:17 UTC"
+  },
+  {
+    "_id": {
+      "$oid": "6aba970a149543543851e359"
+    },
+    "case_id": "CASE-0F798C",
+    "evidence_id": "EV-154750FB",
+    "risk_score": 40,
+    "severity": "Moderate",
+    "findings": "Analyzed email 'Regarding Your Helpdesk Ticket #88491' originating from 'Customer Support <support@legit-brand.test>'. Assigned Risk Score is 40/100 (Moderate Severity) across 2 heuristic indicators. Identified 0 attachment(s) and reconstructed 1 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address.",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-154750FB",
+        "case_id": "CASE-0F798C",
+        "from_address": "Customer Support <support@legit-brand.test>",
+        "from_domain": "legit-brand.test",
+        "to_addresses": [
+          "Employee <employee@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "external-helpdesk-collector@redirect-phish.test",
+        "reply_to_domain": "redirect-phish.test",
+        "subject": "Regarding Your Helpdesk Ticket #88491",
+        "date_str": "Thu, 13 Aug 2026 16:39:50 +0000",
+        "message_id": "<TICKET-88491@legit-brand.test>",
+        "return_path": "",
+        "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@legit-brand.test;\tspf=pass",
+        "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;\th=from:reply-to:to:subject:date:message-id;\tb=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "",
+        "content_type": "text/plain; charset=\"utf-8\"",
+        "body_plain": "Hello,\n\nWe received your inquiry regarding account configuration. \nPlease reply to this email with your updated account reference information so our third-party support desk can process your request.\n\nKind regards,\nHelpdesk Support Team\n",
+        "body_html_sanitized": "",
+        "is_multipart": false,
+        "parts_count": 1,
+        "_id": {
+          "$oid": "6aba970a149543543851e356"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from mail-direct.legit-brand.test (mail-direct.legit-brand.test [203.0.113.77])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 9ZzYyXxWwVv1\n\tfor <employee@receiver-corp.test>; Thu, 13 Aug 2026 16:40:15 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Authentication-Results",
+          "value": "mx.receiver-corp.test;\n\tdkim=pass header.i=@legit-brand.test;\n\tspf=pass",
+          "category": "Authentication Information",
+          "meaning": "Recorded results of automated cryptographic/DNS checks such as SPF, DKIM, DMARC, and ARC.",
+          "is_suspicious": false
+        },
+        {
+          "name": "DKIM-Signature",
+          "value": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;\n\th=from:reply-to:to:subject:date:message-id;\n\tb=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=",
+          "category": "Authentication Information",
+          "meaning": "Cryptographic digital signature header confirming email integrity and domain authorization.",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "Customer Support <support@legit-brand.test>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Reply-To",
+          "value": "external-helpdesk-collector@redirect-phish.test",
+          "category": "Technical Headers",
+          "meaning": "The designated email address where recipient replies should be routed.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Employee <employee@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "Regarding Your Helpdesk Ticket #88491",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Thu, 13 Aug 2026 16:39:50 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<TICKET-88491@legit-brand.test>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "text/plain; charset=\"utf-8\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Transfer-Encoding",
+          "value": "7bit",
+          "category": "Technical Headers",
+          "meaning": "Standard or custom email header 'Content-Transfer-Encoding' providing technical metadata.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "mail-direct.legit-brand.test",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "203.0.113.77",
+          "timestamp": "Thu, 13 Aug 2026 16:40:15 +0000 (UTC)",
+          "protocol": "ESMTPS",
+          "raw_header": "from mail-direct.legit-brand.test (mail-direct.legit-brand.test [203.0.113.77]) by mx.receiver-corp.test (Postfix) with ESMTPS id 9ZzYyXxWwVv1 for <employee@receiver-corp.test>; Thu, 13 Aug 2026 16:40:15 +0000 (UTC)"
+        }
+      ],
+      "attachments": [],
+      "indicators": [
+        {
+          "rule_id": "RULE-01",
+          "name": "Reply-To Address Mismatch",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+          "evidence_support": "From: 'Customer Support <support@legit-brand.test>' vs Reply-To: 'external-helpdesk-collector@redirect-phish.test'"
+        },
+        {
+          "rule_id": "RULE-02",
+          "name": "Cross-Domain Reply Routing",
+          "severity": "Medium",
+          "score": 20,
+          "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+          "evidence_support": "Sender Domain: 'legit-brand.test' vs Reply-To Domain: 'redirect-phish.test'"
+        }
+      ],
+      "risk_score": {
+        "total_score": 40,
+        "severity": "Moderate",
+        "score_breakdown": [
+          {
+            "rule_id": "RULE-01",
+            "name": "Reply-To Address Mismatch",
+            "points": 20,
+            "severity": "Medium"
+          },
+          {
+            "rule_id": "RULE-02",
+            "name": "Cross-Domain Reply Routing",
+            "points": 20,
+            "severity": "Medium"
+          }
+        ],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-13 16:39:50 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-13 16:40:15 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'mail-direct.legit-brand.test' to 'mx.receiver-corp.test' [Observed IP: 203.0.113.77].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-09-28 16:34:18 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-09-28 16:34:18 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 4
+        }
+      ],
+      "body_analysis": {
+        "urls": [],
+        "domains": [],
+        "email_addresses": [],
+        "suspicious_keywords": []
+      },
+      "summary_findings": "Analyzed email 'Regarding Your Helpdesk Ticket #88491' originating from 'Customer Support <support@legit-brand.test>'. Assigned Risk Score is 40/100 (Moderate Severity) across 2 heuristic indicators. Identified 0 attachment(s) and reconstructed 1 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address."
+    },
+    "created_at": "2026-09-28 16:34:18 UTC"
+  },
+  {
+    "_id": {
+      "$oid": "6aba970b149543543851e35e"
+    },
+    "case_id": "CASE-4623A4",
+    "evidence_id": "EV-201170A6",
+    "risk_score": 0,
+    "severity": "Low",
+    "findings": "Analyzed email 'Project Status Update - Q3 Milestones' originating from 'Alice Smith <alice@example.com>'. Assigned Risk Score is 0/100 (Low Severity) across 0 heuristic indicators. Identified 1 attachment(s) and reconstructed 2 mail transfer hop(s).",
+    "analysis_data": {
+      "email": {
+        "evidence_id": "EV-201170A6",
+        "case_id": "CASE-4623A4",
+        "from_address": "Alice Smith <alice@example.com>",
+        "from_domain": "example.com",
+        "to_addresses": [
+          "Bob Jones <investigator@receiver-corp.test>"
+        ],
+        "cc_addresses": [],
+        "bcc_addresses": [],
+        "reply_to": "",
+        "reply_to_domain": null,
+        "subject": "Project Status Update - Q3 Milestones",
+        "date_str": "Mon, 10 Aug 2026 09:30:10 +0000",
+        "message_id": "<CAD7m8Q3k_example_normal_01@example.com>",
+        "return_path": "",
+        "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@example.com header.s=s2026;\tspf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)",
+        "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;\th=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;\tb=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==",
+        "received_spf": "",
+        "user_agent": "",
+        "x_mailer": "",
+        "content_type": "multipart/mixed; boundary=\"===============73829104859182374==\"",
+        "body_plain": "Hi Bob,\n\nHere is the routine weekly status update regarding our Q3 milestone roadmap. \nThe team has finished sprint planning and will proceed according to schedule.\n\nLet me know if you have any questions.\n\nBest regards,\nAlice Smith\nSenior Project Manager\nexample.com\n",
+        "body_html_sanitized": "",
+        "is_multipart": true,
+        "parts_count": 3,
+        "_id": {
+          "$oid": "6aba970b149543543851e35c"
+        }
+      },
+      "headers": [
+        {
+          "name": "Received",
+          "value": "from mail-relay1.example.com (mail-relay1.example.com [198.51.100.12])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 4StLhN23dZz1\n\tfor <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:15 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Received",
+          "value": "from internal-client.example.com ([10.0.0.45])\n\tby mail-relay1.example.com (Postfix) with ESMTP id 3XkLmN99z\n\tfor <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:12 +0000 (UTC)",
+          "category": "Routing Information",
+          "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+          "is_suspicious": false
+        },
+        {
+          "name": "Authentication-Results",
+          "value": "mx.receiver-corp.test;\n\tdkim=pass header.i=@example.com header.s=s2026;\n\tspf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)",
+          "category": "Authentication Information",
+          "meaning": "Recorded results of automated cryptographic/DNS checks such as SPF, DKIM, DMARC, and ARC.",
+          "is_suspicious": false
+        },
+        {
+          "name": "DKIM-Signature",
+          "value": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;\n\th=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;\n\tb=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==",
+          "category": "Authentication Information",
+          "meaning": "Cryptographic digital signature header confirming email integrity and domain authorization.",
+          "is_suspicious": false
+        },
+        {
+          "name": "From",
+          "value": "Alice Smith <alice@example.com>",
+          "category": "Sender Information",
+          "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+          "is_suspicious": false
+        },
+        {
+          "name": "To",
+          "value": "Bob Jones <investigator@receiver-corp.test>",
+          "category": "Recipient Information",
+          "meaning": "Primary recipient(s) address list.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Subject",
+          "value": "Project Status Update - Q3 Milestones",
+          "category": "Technical Headers",
+          "meaning": "Topic or headline of the email communication.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Date",
+          "value": "Mon, 10 Aug 2026 09:30:10 +0000",
+          "category": "Technical Headers",
+          "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Message-ID",
+          "value": "<CAD7m8Q3k_example_normal_01@example.com>",
+          "category": "Technical Headers",
+          "meaning": "Globally unique identifier generated for this specific message instance.",
+          "is_suspicious": false
+        },
+        {
+          "name": "MIME-Version",
+          "value": "1.0",
+          "category": "Technical Headers",
+          "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+          "is_suspicious": false
+        },
+        {
+          "name": "Content-Type",
+          "value": "multipart/mixed; boundary=\"===============73829104859182374==\"",
+          "category": "Technical Headers",
+          "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+          "is_suspicious": false
+        }
+      ],
+      "routing": [
+        {
+          "hop_number": 1,
+          "from_host": "internal-client.example.com",
+          "by_host": "mail-relay1.example.com",
+          "observed_ip": "10.0.0.45",
+          "timestamp": "Mon, 10 Aug 2026 09:30:12 +0000 (UTC)",
+          "protocol": "ESMTP",
+          "raw_header": "from internal-client.example.com ([10.0.0.45]) by mail-relay1.example.com (Postfix) with ESMTP id 3XkLmN99z for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:12 +0000 (UTC)"
+        },
+        {
+          "hop_number": 2,
+          "from_host": "mail-relay1.example.com",
+          "by_host": "mx.receiver-corp.test",
+          "observed_ip": "198.51.100.12",
+          "timestamp": "Mon, 10 Aug 2026 09:30:15 +0000 (UTC)",
+          "protocol": "ESMTPS",
+          "raw_header": "from mail-relay1.example.com (mail-relay1.example.com [198.51.100.12]) by mx.receiver-corp.test (Postfix) with ESMTPS id 4StLhN23dZz1 for <investigator@receiver-corp.test>; Mon, 10 Aug 2026 09:30:15 +0000 (UTC)"
+        }
+      ],
+      "attachments": [
+        {
+          "filename": "Q3_Roadmap_Summary.pdf",
+          "file_extension": ".pdf",
+          "mime_type": "application/pdf",
+          "size": 318,
+          "sha256": "a5c0d1adbf7af51ffeedb41c6b9b9556afa33349997a4319aab2525adff34899",
+          "md5": "3236bde9c5363a00388f0fdff5217da9",
+          "detected_type": "PDF Document",
+          "is_extension_mismatch": false,
+          "is_executable_or_script": false,
+          "attachment_id": "ATT-95CFA6EE",
+          "evidence_id": "EV-201170A6",
+          "content_disposition": "attachment; filename=\"Q3_Roadmap_Summary.pdf\"",
+          "_id": {
+            "$oid": "6aba970b149543543851e35d"
+          }
+        }
+      ],
+      "indicators": [],
+      "risk_score": {
+        "total_score": 0,
+        "severity": "Low",
+        "score_breakdown": [],
+        "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+      },
+      "timeline": [
+        {
+          "event_id": "EVT-001",
+          "timestamp": "2026-08-10 09:30:10 +0000",
+          "title": "Email Message Origination",
+          "description": "Message was composed and timestamped by the sending client.",
+          "category": "email_date",
+          "source": "Date Header",
+          "order": 1
+        },
+        {
+          "event_id": "EVT-002",
+          "timestamp": "2026-08-10 09:30:12 +0000",
+          "title": "MTA Relay Transfer (Hop 1)",
+          "description": "Transferred from 'internal-client.example.com' to 'mail-relay1.example.com' [Observed IP: 10.0.0.45].",
+          "category": "routing_hop",
+          "source": "Received Header #1",
+          "order": 2
+        },
+        {
+          "event_id": "EVT-003",
+          "timestamp": "2026-08-10 09:30:15 +0000",
+          "title": "MTA Relay Transfer (Hop 2)",
+          "description": "Transferred from 'mail-relay1.example.com' to 'mx.receiver-corp.test' [Observed IP: 198.51.100.12].",
+          "category": "routing_hop",
+          "source": "Received Header #2",
+          "order": 3
+        },
+        {
+          "event_id": "EVT-004",
+          "timestamp": "2026-09-28 16:34:19 UTC",
+          "title": "Forensic Evidence Acquisition",
+          "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+          "category": "evidence_upload",
+          "source": "Investigator Ingestion",
+          "order": 4
+        },
+        {
+          "event_id": "EVT-005",
+          "timestamp": "2026-09-28 16:34:19 UTC",
+          "title": "Automated Forensic Analysis Completed",
+          "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+          "category": "analysis",
+          "source": "MailTrace Engine",
+          "order": 5
+        }
+      ],
+      "body_analysis": {
+        "urls": [],
+        "domains": [],
+        "email_addresses": [],
+        "suspicious_keywords": []
+      },
+      "summary_findings": "Analyzed email 'Project Status Update - Q3 Milestones' originating from 'Alice Smith <alice@example.com>'. Assigned Risk Score is 0/100 (Low Severity) across 0 heuristic indicators. Identified 1 attachment(s) and reconstructed 2 mail transfer hop(s)."
+    },
+    "created_at": "2026-09-28 16:34:19 UTC"
+  }
+]

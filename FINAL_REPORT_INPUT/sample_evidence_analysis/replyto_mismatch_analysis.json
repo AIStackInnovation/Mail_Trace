@@ -1,0 +1,222 @@
+{
+  "case_id": "CASE-0F798C",
+  "evidence": {
+    "evidence_id": "EV-154750FB",
+    "case_id": "CASE-0F798C",
+    "filename": "replyto_mismatch.eml",
+    "file_size": 1105,
+    "sha256": "e9231c577bdc685990f14a9174dbe62a822f4a9078a7497d9c6815991a4e2593",
+    "md5": "e264f25cfb0534cc631cffcc10673c9e",
+    "uploaded_at": "2026-09-28 16:34:18 UTC",
+    "is_duplicate": false,
+    "duplicate_of": []
+  },
+  "email": {
+    "evidence_id": "EV-154750FB",
+    "case_id": "CASE-0F798C",
+    "from_address": "Customer Support <support@legit-brand.test>",
+    "from_name": null,
+    "from_domain": "legit-brand.test",
+    "to_addresses": [
+      "Employee <employee@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "external-helpdesk-collector@redirect-phish.test",
+    "reply_to_domain": "redirect-phish.test",
+    "subject": "Regarding Your Helpdesk Ticket #88491",
+    "date_str": "Thu, 13 Aug 2026 16:39:50 +0000",
+    "message_id": "<TICKET-88491@legit-brand.test>",
+    "return_path": "",
+    "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@legit-brand.test;\tspf=pass",
+    "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;\th=from:reply-to:to:subject:date:message-id;\tb=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "text/plain; charset=\"utf-8\"",
+    "body_plain": "Hello,\n\nWe received your inquiry regarding account configuration. \nPlease reply to this email with your updated account reference information so our third-party support desk can process your request.\n\nKind regards,\nHelpdesk Support Team\n",
+    "body_html_sanitized": "",
+    "is_multipart": false,
+    "parts_count": 1
+  },
+  "headers": [
+    {
+      "name": "Received",
+      "value": "from mail-direct.legit-brand.test (mail-direct.legit-brand.test [203.0.113.77])\n\tby mx.receiver-corp.test (Postfix) with ESMTPS id 9ZzYyXxWwVv1\n\tfor <employee@receiver-corp.test>; Thu, 13 Aug 2026 16:40:15 +0000 (UTC)",
+      "category": "Routing Information",
+      "meaning": "Hop-by-hop transit record added by each intermediary Mail Transfer Agent (MTA).",
+      "is_suspicious": false
+    },
+    {
+      "name": "Authentication-Results",
+      "value": "mx.receiver-corp.test;\n\tdkim=pass header.i=@legit-brand.test;\n\tspf=pass",
+      "category": "Authentication Information",
+      "meaning": "Recorded results of automated cryptographic/DNS checks such as SPF, DKIM, DMARC, and ARC.",
+      "is_suspicious": false
+    },
+    {
+      "name": "DKIM-Signature",
+      "value": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;\n\th=from:reply-to:to:subject:date:message-id;\n\tb=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=",
+      "category": "Authentication Information",
+      "meaning": "Cryptographic digital signature header confirming email integrity and domain authorization.",
+      "is_suspicious": false
+    },
+    {
+      "name": "From",
+      "value": "Customer Support <support@legit-brand.test>",
+      "category": "Sender Information",
+      "meaning": "Specifies the author/sender of the message as declared by the client or submission server.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Reply-To",
+      "value": "external-helpdesk-collector@redirect-phish.test",
+      "category": "Technical Headers",
+      "meaning": "The designated email address where recipient replies should be routed.",
+      "is_suspicious": false
+    },
+    {
+      "name": "To",
+      "value": "Employee <employee@receiver-corp.test>",
+      "category": "Recipient Information",
+      "meaning": "Primary recipient(s) address list.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Subject",
+      "value": "Regarding Your Helpdesk Ticket #88491",
+      "category": "Technical Headers",
+      "meaning": "Topic or headline of the email communication.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Date",
+      "value": "Thu, 13 Aug 2026 16:39:50 +0000",
+      "category": "Technical Headers",
+      "meaning": "Origination timestamp assigned by the sending client or initial mail submission agent.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Message-ID",
+      "value": "<TICKET-88491@legit-brand.test>",
+      "category": "Technical Headers",
+      "meaning": "Globally unique identifier generated for this specific message instance.",
+      "is_suspicious": false
+    },
+    {
+      "name": "MIME-Version",
+      "value": "1.0",
+      "category": "Technical Headers",
+      "meaning": "Specifies compliance with Multipurpose Internet Mail Extensions standard.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Content-Type",
+      "value": "text/plain; charset=\"utf-8\"",
+      "category": "Technical Headers",
+      "meaning": "Specifies the MIME format, boundary markers, or character encoding of the payload.",
+      "is_suspicious": false
+    },
+    {
+      "name": "Content-Transfer-Encoding",
+      "value": "7bit",
+      "category": "Technical Headers",
+      "meaning": "Standard or custom email header 'Content-Transfer-Encoding' providing technical metadata.",
+      "is_suspicious": false
+    }
+  ],
+  "routing": [
+    {
+      "hop_number": 1,
+      "from_host": "mail-direct.legit-brand.test",
+      "by_host": "mx.receiver-corp.test",
+      "observed_ip": "203.0.113.77",
+      "timestamp": "Thu, 13 Aug 2026 16:40:15 +0000 (UTC)",
+      "protocol": "ESMTPS",
+      "raw_header": "from mail-direct.legit-brand.test (mail-direct.legit-brand.test [203.0.113.77]) by mx.receiver-corp.test (Postfix) with ESMTPS id 9ZzYyXxWwVv1 for <employee@receiver-corp.test>; Thu, 13 Aug 2026 16:40:15 +0000 (UTC)"
+    }
+  ],
+  "attachments": [],
+  "timeline": [
+    {
+      "event_id": "EVT-001",
+      "timestamp": "2026-08-13 16:39:50 +0000",
+      "title": "Email Message Origination",
+      "description": "Message was composed and timestamped by the sending client.",
+      "category": "email_date",
+      "source": "Date Header",
+      "order": 1
+    },
+    {
+      "event_id": "EVT-002",
+      "timestamp": "2026-08-13 16:40:15 +0000",
+      "title": "MTA Relay Transfer (Hop 1)",
+      "description": "Transferred from 'mail-direct.legit-brand.test' to 'mx.receiver-corp.test' [Observed IP: 203.0.113.77].",
+      "category": "routing_hop",
+      "source": "Received Header #1",
+      "order": 2
+    },
+    {
+      "event_id": "EVT-003",
+      "timestamp": "2026-09-28 16:34:18 UTC",
+      "title": "Forensic Evidence Acquisition",
+      "description": "EML evidence file ingested into MailTrace and cryptographic hash generated.",
+      "category": "evidence_upload",
+      "source": "Investigator Ingestion",
+      "order": 3
+    },
+    {
+      "event_id": "EVT-004",
+      "timestamp": "2026-09-28 16:34:18 UTC",
+      "title": "Automated Forensic Analysis Completed",
+      "description": "Headers, attachments, routing chain, and rule heuristics processed.",
+      "category": "analysis",
+      "source": "MailTrace Engine",
+      "order": 4
+    }
+  ],
+  "indicators": [
+    {
+      "rule_id": "RULE-01",
+      "name": "Reply-To Address Mismatch",
+      "severity": "Medium",
+      "score": 20,
+      "explanation": "The Reply-To address differs from the sender address and may route recipient replies to an alternate destination.",
+      "evidence_support": "From: 'Customer Support <support@legit-brand.test>' vs Reply-To: 'external-helpdesk-collector@redirect-phish.test'"
+    },
+    {
+      "rule_id": "RULE-02",
+      "name": "Cross-Domain Reply Routing",
+      "severity": "Medium",
+      "score": 20,
+      "explanation": "The recipient replies will be dispatched to a completely different second-level domain than the sender domain.",
+      "evidence_support": "Sender Domain: 'legit-brand.test' vs Reply-To Domain: 'redirect-phish.test'"
+    }
+  ],
+  "risk_score": {
+    "total_score": 40,
+    "severity": "Moderate",
+    "score_breakdown": [
+      {
+        "rule_id": "RULE-01",
+        "name": "Reply-To Address Mismatch",
+        "points": 20,
+        "severity": "Medium"
+      },
+      {
+        "rule_id": "RULE-02",
+        "name": "Cross-Domain Reply Routing",
+        "points": 20,
+        "severity": "Medium"
+      }
+    ],
+    "methodology": "Rule-Based Investigation Risk Score (Transparent Heuristics)"
+  },
+  "body_analysis": {
+    "urls": [],
+    "domains": [],
+    "email_addresses": [],
+    "suspicious_keywords": []
+  },
+  "summary_findings": "Analyzed email 'Regarding Your Helpdesk Ticket #88491' originating from 'Customer Support <support@legit-brand.test>'. Assigned Risk Score is 40/100 (Moderate Severity) across 2 heuristic indicators. Identified 0 attachment(s) and reconstructed 1 mail transfer hop(s). NOTE: Reply-To address redirects replies away from the sender address."
+}

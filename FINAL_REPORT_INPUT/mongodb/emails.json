@@ -1,0 +1,182 @@
+[
+  {
+    "_id": {
+      "$oid": "6aba9202453f37c2a557012c"
+    },
+    "evidence_id": "EV-19C0A27D",
+    "case_id": "CASE-C3BC20",
+    "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+    "from_domain": "bank-notices.test",
+    "to_addresses": [
+      "Accounting Dept <accounting@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "recovery-funds@external-dropzone.test",
+    "reply_to_domain": "external-dropzone.test",
+    "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+    "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+    "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+    "return_path": "",
+    "authentication_results": "",
+    "dkim_signature": "",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "DarkMassMailer Pro v3.1",
+    "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+    "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  {
+    "_id": {
+      "$oid": "6aba93c474b593cdaf5a87fd"
+    },
+    "evidence_id": "EV-05602DD1",
+    "case_id": "CASE-7DACF2",
+    "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+    "from_domain": "bank-notices.test",
+    "to_addresses": [
+      "Accounting Dept <accounting@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "recovery-funds@external-dropzone.test",
+    "reply_to_domain": "external-dropzone.test",
+    "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+    "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+    "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+    "return_path": "",
+    "authentication_results": "",
+    "dkim_signature": "",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "DarkMassMailer Pro v3.1",
+    "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+    "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  {
+    "_id": {
+      "$oid": "6aba9708149543543851e344"
+    },
+    "evidence_id": "EV-A17706BD",
+    "case_id": "CASE-F58B64",
+    "from_address": "Corporate Accounts Billing <billing-security@bank-notices.test>",
+    "from_domain": "bank-notices.test",
+    "to_addresses": [
+      "Accounting Dept <accounting@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "recovery-funds@external-dropzone.test",
+    "reply_to_domain": "external-dropzone.test",
+    "subject": "URGENT: Verify Account Immediately - Wire Transfer Payment Required",
+    "date_str": "Tue, 11 Aug 2026 14:14:50 +0000",
+    "message_id": "<INV-2026-SUSP-991203@darkrelay.test>",
+    "return_path": "",
+    "authentication_results": "",
+    "dkim_signature": "",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "DarkMassMailer Pro v3.1",
+    "content_type": "multipart/mixed; boundary=\"===============99887766554433221==\"",
+    "body_plain": "FINAL NOTICE:\n\nYour company corporate banking profile has an overdue invoice attached that requires immediate action.\nFailure to verify account details and execute the wire transfer payment required within 24 hours will result in account suspension.\n\nPlease review the attached invoice immediately and visit http://secure-verify-update.phish-domain.test/login to confirm identity.\n\nAccounts Security Team",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  {
+    "_id": {
+      "$oid": "6aba9709149543543851e34f"
+    },
+    "evidence_id": "EV-6BB39593",
+    "case_id": "CASE-68AA41",
+    "from_address": "Vendor Billing <invoices@vendor-docs.test>",
+    "from_domain": "vendor-docs.test",
+    "to_addresses": [
+      "Purchasing <purchasing@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "",
+    "reply_to_domain": null,
+    "subject": "Scanned Contract Agreement - August 2026",
+    "date_str": "Wed, 12 Aug 2026 11:19:40 +0000",
+    "message_id": "<DOC-MISMATCH-98172@vendor-docs.test>",
+    "return_path": "",
+    "authentication_results": "",
+    "dkim_signature": "",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "multipart/mixed; boundary=\"===============55443322110099887==\"",
+    "body_plain": "Dear Team,\n\nAttached is the scanned PDF copy of the renewed service agreement for your review.\n\nThanks,\nVendor Billing Team\n",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  },
+  {
+    "_id": {
+      "$oid": "6aba970a149543543851e356"
+    },
+    "evidence_id": "EV-154750FB",
+    "case_id": "CASE-0F798C",
+    "from_address": "Customer Support <support@legit-brand.test>",
+    "from_domain": "legit-brand.test",
+    "to_addresses": [
+      "Employee <employee@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "external-helpdesk-collector@redirect-phish.test",
+    "reply_to_domain": "redirect-phish.test",
+    "subject": "Regarding Your Helpdesk Ticket #88491",
+    "date_str": "Thu, 13 Aug 2026 16:39:50 +0000",
+    "message_id": "<TICKET-88491@legit-brand.test>",
+    "return_path": "",
+    "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@legit-brand.test;\tspf=pass",
+    "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=legit-brand.test;\th=from:reply-to:to:subject:date:message-id;\tb=c2FtcGxlZGltc2lnbmF0dXJlZm9ybGVnaXRicmFuZHRlc3Q=",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "text/plain; charset=\"utf-8\"",
+    "body_plain": "Hello,\n\nWe received your inquiry regarding account configuration. \nPlease reply to this email with your updated account reference information so our third-party support desk can process your request.\n\nKind regards,\nHelpdesk Support Team\n",
+    "body_html_sanitized": "",
+    "is_multipart": false,
+    "parts_count": 1
+  },
+  {
+    "_id": {
+      "$oid": "6aba970b149543543851e35c"
+    },
+    "evidence_id": "EV-201170A6",
+    "case_id": "CASE-4623A4",
+    "from_address": "Alice Smith <alice@example.com>",
+    "from_domain": "example.com",
+    "to_addresses": [
+      "Bob Jones <investigator@receiver-corp.test>"
+    ],
+    "cc_addresses": [],
+    "bcc_addresses": [],
+    "reply_to": "",
+    "reply_to_domain": null,
+    "subject": "Project Status Update - Q3 Milestones",
+    "date_str": "Mon, 10 Aug 2026 09:30:10 +0000",
+    "message_id": "<CAD7m8Q3k_example_normal_01@example.com>",
+    "return_path": "",
+    "authentication_results": "mx.receiver-corp.test;\tdkim=pass header.i=@example.com header.s=s2026;\tspf=pass (receiver-corp.test: domain of alice@example.com designates 198.51.100.12 as permitted sender)",
+    "dkim_signature": "v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=s2026;\th=from:to:subject:date:message-id; bh=2jmj7l5rSw0yVb/vlWAYkK/YBwk=;\tb=dGhpcyBpcyBhIHNhbXBsZSBka2ltIHNpZ25hdHVyZSBmb3IgdGVzdGluZw==",
+    "received_spf": "",
+    "user_agent": "",
+    "x_mailer": "",
+    "content_type": "multipart/mixed; boundary=\"===============73829104859182374==\"",
+    "body_plain": "Hi Bob,\n\nHere is the routine weekly status update regarding our Q3 milestone roadmap. \nThe team has finished sprint planning and will proceed according to schedule.\n\nLet me know if you have any questions.\n\nBest regards,\nAlice Smith\nSenior Project Manager\nexample.com\n",
+    "body_html_sanitized": "",
+    "is_multipart": true,
+    "parts_count": 3
+  }
+]
